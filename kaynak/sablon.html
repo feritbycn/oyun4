@@ -1,0 +1,33 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#16263a"><title>Kuzey Birliği</title>
+<style>
+*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:#16263a;color:#f3f8fc;font:600 16px/1.45 Roboto,system-ui,sans-serif}
+[hidden]{display:none!important}canvas{position:fixed;inset:0;width:100%;height:100%;display:block}#yazi,#isik,#kizil{pointer-events:none}
+#isik{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 55%,#07101c80 125%),linear-gradient(#0a162566,transparent 17%)}
+#kizil{position:fixed;inset:0;opacity:0;background:radial-gradient(ellipse at center,transparent 35%,#c01818 120%)}
+#ust{position:fixed;left:50%;translate:-50%;top:max(12px,env(safe-area-inset-top));width:min(100% - 24px,520px);display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;pointer-events:none}
+#can{position:relative;width:92px;height:32px;border-radius:10px;background:#0c1826b8;overflow:hidden;display:flex;align-items:center;gap:7px;padding-left:10px;font-variant-numeric:tabular-nums}
+#can::before{content:"";position:absolute;inset:0;background:#b9302f;transform-origin:left;scale:var(--v,1) 1;transition:scale .25s}#can>*{position:relative}#can svg{width:15px;fill:#fff}
+#yol{display:flex;align-items:center;gap:9px}#yol>span{font-weight:800;font-size:15px;min-width:1.2em;text-align:center;text-shadow:0 1px 4px #000a}#yol>i{flex:1;height:6px;border-radius:3px;background:#0c182699;overflow:hidden}#yol>i::after{content:"";display:block;height:100%;background:#f3f8fc;transform-origin:left;scale:var(--v,0) 1}
+#yol svg{width:18px;fill:#9fe0ff;filter:drop-shadow(0 1px 3px #000a)}
+#mola{pointer-events:auto;width:46px;height:46px;border:0;border-radius:14px;background:#0c1826b8;color:inherit;display:grid;place-items:center;cursor:pointer}#mola svg{width:18px;fill:#fff}
+#kralBar{position:fixed;left:50%;translate:-50%;top:calc(max(12px,env(safe-area-inset-top)) + 58px);width:min(78%,400px);text-align:center;font-weight:800;font-size:17px;text-shadow:0 1px 6px #000c;pointer-events:none}
+#kralBar i{display:block;height:11px;margin-top:4px;border-radius:6px;background:#0c1826c4;overflow:hidden}#kralBar i::after{content:"";display:block;height:100%;background:linear-gradient(#a6e6ff,#3a9fe0);transform-origin:left;scale:var(--v,1) 1;transition:scale .12s}
+#giris{position:fixed;inset:0;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:calc(env(safe-area-inset-top) + 13vh) 22px calc(env(safe-area-inset-bottom) + 34px);background:linear-gradient(#0a1625a6,transparent 38%,transparent 66%,#0a1625c9);transition:opacity .35s}
+body:not([data-durum=hazir]) #giris{opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s .35s}
+#giris h1{margin:0;font:900 clamp(42px,13.5vw,76px)/.92 "Roboto Condensed","Arial Narrow",Roboto,system-ui,sans-serif;font-stretch:condensed;letter-spacing:-.025em;text-shadow:0 3px 22px #061120b0}
+#baslik{margin-top:15px;font-size:17px;text-shadow:0 1px 6px #000a}#baslik i{font-style:normal;color:#cfe3f3;margin-left:7px}
+#alt p{margin:0 auto 17px;max-width:19em;text-shadow:0 1px 6px #000c}#alt b{display:block;font-weight:800;font-size:19px;padding:15px 34px;border-radius:15px;background:#f2b33d;color:#1d1405;animation:kay 1.7s ease-in-out infinite alternate}@keyframes kay{from{translate:-7px}to{translate:7px}}
+#pencere{position:fixed;inset:0;display:grid;place-items:center;padding:20px;background:#07101c8c;animation:gel .25s}@keyframes gel{from{opacity:0}}
+#kart{width:min(100%,370px);padding:27px 22px 20px;border-radius:22px;background:#13233647;background:#14253af0;text-align:center;box-shadow:0 22px 60px #0009;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#kart h2{grid-column:1/-1;margin:0;font:900 36px/1 "Roboto Condensed",Roboto,system-ui,sans-serif;letter-spacing:-.02em}#kart.zafer h2{color:#ffd06a}#kart.yenilgi h2{color:#ff9a8c}#kart p{grid-column:1/-1;margin:0 0 10px;color:#c9d9e7;font-weight:500}
+#kart button{font:inherit;border:0;border-radius:13px;min-height:48px;color:#f3f8fc;background:#2a4059;cursor:pointer}#kart button:active,#mola:active{scale:.97}#kart .ana{grid-column:1/-1;min-height:56px;font-size:18px;font-weight:800;background:#f2b33d;color:#1d1405}
+#kart section{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:8px 0}#kart section+.ikinci{grid-column:1/-1}#kart section button:disabled{opacity:.35}#kart section .secili{background:#f2b33d;color:#1d1405}
+button:focus-visible{outline:3px solid #9fe0ff;outline-offset:2px}#yukle{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:#16263a;padding:24px;font-size:18px}@media(prefers-reduced-motion:reduce){#alt b{animation:none}}
+</style></head><body data-durum="hazir">
+<canvas id="sahne"></canvas><div id="isik"></div><canvas id="yazi"></canvas><div id="kizil"></div>
+<div id="ust"><div id="can"><svg viewBox="0 0 24 24"><path d="M12 21 3.6 12.4a5.4 5.4 0 0 1 7.7-7.6l.7.8.7-.8a5.4 5.4 0 0 1 7.7 7.6z"/></svg><b>100</b></div><div id="yol"><span id="bolumNo">1</span><i></i><svg viewBox="0 0 24 24"><path d="M3 19h18v2H3zM3 6l5 5 4-8 4 8 5-5-2 11H5z"/></svg></div><button id="mola" aria-label="Duraklat"><svg viewBox="0 0 18 18"><path d="M3 2h4v14H3zm8 0h4v14h-4z"/></svg></button></div>
+<div id="kralBar" hidden>Buz Kralı<i></i></div>
+<div id="giris"><div><h1>Kuzey<br>Birliği</h1><div id="baslik"><b></b><i></i></div></div><div id="alt"><p>Fıçıları kır, okçuları birliğine kat. Atış otomatik; kralın buz kayalarından kaç.</p><b>Kaydır ve başla</b></div></div>
+<div id="pencere" hidden><article id="kart"></article></div><div id="yukle">Kuzey Birliği yükleniyor</div>
+<script>/*KOD*/</script></body></html>
