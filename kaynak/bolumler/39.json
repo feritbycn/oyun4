@@ -1,0 +1,164 @@
+{
+ "bolum": 39,
+ "dunya": "ates",
+ "ad": "Cehennem Kalesi",
+ "gorev": "kusatma",
+ "giris": "Kuleler ateş kusuyor. Surları aş.",
+ "bitis": "Cehennem Kalesi düştü.",
+ "harita": {
+  "model": "kale",
+  "tohum": 1448
+ },
+ "uzunluk": 214,
+ "hiz": 3.6,
+ "zorluk": 9.41,
+ "hasarK": 1.66,
+ "baslangic": {
+  "okcu": 34,
+  "kilic": 11,
+  "kalkan": 8,
+  "buyucu": 5,
+  "bombaci": 4
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 0,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 88,
+   "tip": "fici",
+   "x": -2,
+   "can": 17,
+   "kazanc": 9,
+   "asker": "kilic"
+  },
+  {
+   "m": 116,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 18
+    },
+    {
+     "arti": 8,
+     "asker": "bombaci"
+    }
+   ]
+  },
+  {
+   "m": 160,
+   "tip": "fici",
+   "x": 2,
+   "can": 18,
+   "kazanc": 10,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 54,
+   "dusman": "demir",
+   "n": 2
+  },
+  {
+   "m": 102,
+   "dusman": "patlayan",
+   "n": 7,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 176,
+   "dusman": "demir",
+   "n": 3
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 42,
+   "tip": "kule",
+   "x": -4.3,
+   "can": 60,
+   "dur": 9,
+   "ates": 1,
+   "ara": 2.6
+  },
+  {
+   "m": 74,
+   "tip": "kule",
+   "x": 4.3,
+   "can": 60,
+   "dur": 9,
+   "ates": 1,
+   "ara": 2.6
+  },
+  {
+   "m": 136,
+   "tip": "kule",
+   "x": -4.3,
+   "can": 58,
+   "dur": 9,
+   "ates": 1,
+   "ara": 3
+  },
+  {
+   "m": 138,
+   "tip": "kule",
+   "x": 4.3,
+   "can": 58,
+   "dur": 11,
+   "ates": 1,
+   "ara": 3
+  },
+  {
+   "m": 206,
+   "tip": "kapi",
+   "x": 0,
+   "can": 260,
+   "dur": 9,
+   "gen": 9,
+   "son": 1,
+   "uret": {
+    "tipler": [
+     "ates",
+     "patlayan",
+     "kalkanli"
+    ],
+    "ara": 1.8,
+    "max": 16
+   }
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 150,
+   "x": 0,
+   "guc": "sifa"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Kale kapısı kırılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 192,
+  "sandik": null
+ },
+ "muzik": "ates",
+ "ortam": "ates",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "demir",
+  "patlayan",
+  "ates",
+  "kalkanli"
+ ]
+}

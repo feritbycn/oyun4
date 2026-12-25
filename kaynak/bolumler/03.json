@@ -1,0 +1,120 @@
+{
+ "bolum": 3,
+ "dunya": "donmus",
+ "ad": "Buzlu Köprü",
+ "gorev": "kopru",
+ "giris": "Köprü dar. Sonundaki barikatı yıkmalısın.",
+ "bitis": "Barikat devrildi, köprü geçildi.",
+ "harita": {
+  "model": "kopru",
+  "tohum": 116
+ },
+ "uzunluk": 132,
+ "hiz": 3.6,
+ "zorluk": 1.24,
+ "hasarK": 0.8,
+ "baslangic": {
+  "okcu": 5,
+  "kilic": 1
+ },
+ "askerNoktalari": [
+  {
+   "m": 24,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 4
+    },
+    {
+     "arti": 6
+    }
+   ]
+  },
+  {
+   "m": 52,
+   "tip": "fici",
+   "x": -2.3,
+   "can": 9,
+   "kazanc": 4,
+   "asker": "okcu"
+  },
+  {
+   "m": 58,
+   "tip": "fici",
+   "x": 2.3,
+   "can": 9,
+   "kazanc": 4,
+   "asker": "kilic"
+  },
+  {
+   "m": 86,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 8
+    },
+    {
+     "arti": 5,
+     "asker": "kilic"
+    }
+   ]
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 36,
+   "dusman": "asker",
+   "n": 3,
+   "dizi": "tek"
+  },
+  {
+   "m": 70,
+   "dusman": "asker",
+   "n": 4,
+   "dizi": "sira",
+   "en": 2
+  },
+  {
+   "m": 98,
+   "dusman": "asker",
+   "n": 4,
+   "dizi": "tek",
+   "k": 1
+  },
+  {
+   "m": 126,
+   "dusman": "asker",
+   "n": 3,
+   "dizi": "sira"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 120,
+   "tip": "barikat",
+   "x": 0,
+   "can": 34,
+   "dur": 7,
+   "gen": 9
+  }
+ ],
+ "duraklar": [],
+ "gucler": [],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 48,
+  "sandik": null
+ },
+ "muzik": "donmus",
+ "ortam": "donmus",
+ "reklam": {
+  "gecis": false,
+  "odullu": false
+ },
+ "dusmanlar": [
+  "asker"
+ ]
+}

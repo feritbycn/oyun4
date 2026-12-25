@@ -1,0 +1,160 @@
+{
+ "bolum": 24,
+ "dunya": "col",
+ "ad": "Antik Hazine",
+ "gorev": "hazine",
+ "giris": "Hazine sandıkları kaçıyor. Yakala!",
+ "bitis": "Kayıp hazine artık Kuzey'in.",
+ "harita": {
+  "model": "sehir",
+  "tohum": 893
+ },
+ "uzunluk": 224,
+ "hiz": 3.6,
+ "zorluk": 15.26,
+ "hasarK": 1.36,
+ "baslangic": {
+  "okcu": 21,
+  "kilic": 8,
+  "kalkan": 4,
+  "suvari": 3
+ },
+ "askerNoktalari": [
+  {
+   "m": 52,
+   "tip": "fici",
+   "x": 2,
+   "can": 15,
+   "kazanc": 7,
+   "asker": "okcu"
+  },
+  {
+   "m": 90,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 12
+    },
+    {
+     "altin": 60,
+     "ad": "Altın"
+    }
+   ]
+  },
+  {
+   "m": 130,
+   "tip": "fici",
+   "x": -2,
+   "can": 16,
+   "kazanc": 5,
+   "asker": "suvari"
+  },
+  {
+   "m": 144,
+   "tip": "kapilar",
+   "gizli2": 1,
+   "secenek": [
+    {
+     "x": 3.2,
+     "altin": 120,
+     "ad": "Gizli hazine"
+    }
+   ]
+  },
+  {
+   "m": 182,
+   "tip": "fici",
+   "x": 0,
+   "can": 16,
+   "kazanc": 8,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 38,
+   "dusman": "iskelet",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 76,
+   "dusman": "mumya",
+   "n": 4
+  },
+  {
+   "m": 116,
+   "dusman": "akrep",
+   "n": 7,
+   "dizi": "yan"
+  },
+  {
+   "m": 156,
+   "dusman": "iskelet",
+   "n": 9,
+   "dizi": "sira",
+   "en": 5
+  },
+  {
+   "m": 206,
+   "dusman": "mumya",
+   "n": 6,
+   "dizi": "zikzak"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 24,
+   "tip": "sandik",
+   "x": 0,
+   "can": 9,
+   "altin": 40,
+   "gez": 1.3
+  },
+  {
+   "m": 64,
+   "tip": "sandik",
+   "x": 0,
+   "can": 9,
+   "altin": 50,
+   "gez": 1.6
+  },
+  {
+   "m": 104,
+   "tip": "sandik",
+   "x": 0,
+   "can": 9,
+   "altin": 60,
+   "gez": 1.8
+  },
+  {
+   "m": 170,
+   "tip": "sandik",
+   "x": 0,
+   "can": 9,
+   "altin": 80,
+   "gez": 2
+  }
+ ],
+ "duraklar": [],
+ "gucler": [],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 132,
+  "sandik": null
+ },
+ "muzik": "col",
+ "ortam": "col",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "iskelet",
+  "mumya",
+  "akrep"
+ ]
+}

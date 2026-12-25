@@ -1,0 +1,144 @@
+{
+ "bolum": 28,
+ "dunya": "col",
+ "ad": "Çöl Süvarileri",
+ "gorev": "hucum",
+ "giris": "Kırmızı şerit hücum yoludur. Yana kaç.",
+ "bitis": "Atlılar bozguna uğradı.",
+ "harita": {
+  "model": "acik",
+  "tohum": 1041
+ },
+ "uzunluk": 230,
+ "hiz": 3.6,
+ "zorluk": 16.4,
+ "hasarK": 1.44,
+ "baslangic": {
+  "okcu": 24,
+  "kilic": 9,
+  "kalkan": 6,
+  "suvari": 3
+ },
+ "askerNoktalari": [
+  {
+   "m": 44,
+   "tip": "fici",
+   "x": -2,
+   "can": 16,
+   "kazanc": 8,
+   "asker": "okcu"
+  },
+  {
+   "m": 84,
+   "tip": "fici",
+   "x": 2,
+   "can": 16,
+   "kazanc": 5,
+   "asker": "suvari"
+  },
+  {
+   "m": 116,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 14
+    },
+    {
+     "arti": 6,
+     "asker": "kalkan"
+    }
+   ]
+  },
+  {
+   "m": 164,
+   "tip": "fici",
+   "x": 0,
+   "can": 17,
+   "kazanc": 9,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 30,
+   "dusman": "atli",
+   "n": 1,
+   "x": 0
+  },
+  {
+   "m": 60,
+   "dusman": "atli",
+   "n": 2
+  },
+  {
+   "m": 70,
+   "dusman": "iskelet",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 100,
+   "dusman": "atli",
+   "n": 3,
+   "dizi": "tek"
+  },
+  {
+   "m": 132,
+   "dusman": "atli",
+   "n": 3,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 142,
+   "dusman": "akrep",
+   "n": 6,
+   "dizi": "yan"
+  },
+  {
+   "m": 180,
+   "dusman": "atli",
+   "n": 4,
+   "dizi": "tek"
+  },
+  {
+   "m": 192,
+   "dusman": "mumya",
+   "n": 5
+  },
+  {
+   "m": 214,
+   "dusman": "atli",
+   "n": 4,
+   "dizi": "zikzak"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 152,
+   "x": -2,
+   "guc": "enerji"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 148,
+  "sandik": null
+ },
+ "muzik": "col",
+ "ortam": "col",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "atli",
+  "iskelet",
+  "akrep",
+  "mumya"
+ ]
+}

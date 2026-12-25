@@ -1,0 +1,143 @@
+{
+ "bolum": 14,
+ "dunya": "orman",
+ "ad": "Kayıp Kervan",
+ "gorev": "koruma",
+ "giris": "Malzeme arabası hareket ediyor. Yanından ayrılma.",
+ "bitis": "Kervan limana ulaştı.",
+ "harita": {
+  "model": "yol",
+  "tohum": 523
+ },
+ "uzunluk": 192,
+ "hiz": 3.6,
+ "zorluk": 6.16,
+ "hasarK": 1.16,
+ "baslangic": {
+  "okcu": 15,
+  "kilic": 6,
+  "kalkan": 3
+ },
+ "askerNoktalari": [
+  {
+   "m": 38,
+   "tip": "fici",
+   "x": -2.4,
+   "can": 13,
+   "kazanc": 6,
+   "asker": "okcu"
+  },
+  {
+   "m": 66,
+   "tip": "fici",
+   "x": 2.4,
+   "can": 14,
+   "kazanc": 3,
+   "asker": "suvari"
+  },
+  {
+   "m": 94,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 10
+    },
+    {
+     "arti": 4,
+     "asker": "suvari"
+    }
+   ]
+  },
+  {
+   "m": 144,
+   "tip": "fici",
+   "x": 2.2,
+   "can": 15,
+   "kazanc": 7,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 26,
+   "dusman": "goblin",
+   "n": 4,
+   "eskort": 1
+  },
+  {
+   "m": 52,
+   "dusman": "goblin",
+   "n": 6,
+   "dizi": "yan",
+   "eskort": 1
+  },
+  {
+   "m": 80,
+   "dusman": "kalkanli",
+   "n": 4,
+   "eskort": 1,
+   "dizi": "tek"
+  },
+  {
+   "m": 108,
+   "dusman": "orumcek",
+   "n": 3,
+   "eskort": 1
+  },
+  {
+   "m": 130,
+   "dusman": "goblin",
+   "n": 8,
+   "dizi": "zikzak",
+   "eskort": 1
+  },
+  {
+   "m": 158,
+   "dusman": "goblin",
+   "n": 7,
+   "dizi": "yan",
+   "eskort": 1
+  },
+  {
+   "m": 178,
+   "dusman": "kalkanli",
+   "n": 5,
+   "dizi": "v",
+   "eskort": 1
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 118,
+   "x": -2,
+   "guc": "enerji"
+  }
+ ],
+ "boss": null,
+ "eskort": {
+  "ad": "Kervan",
+  "tip": "kervan",
+  "x": 0,
+  "can": 150
+ },
+ "kazanma": "Kervan yolun sonuna ulaşır",
+ "kaybetme": "Ordu tükenir veya kervan yok edilir",
+ "odul": {
+  "altin": 92,
+  "sandik": null
+ },
+ "muzik": "orman",
+ "ortam": "orman",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "goblin",
+  "kalkanli",
+  "orumcek"
+ ]
+}

@@ -12,10 +12,10 @@ export function gurultu(x, y, px = 1e6, py = 1e6) {
   return (k(xi, yi) * (1 - u) + k(xi + 1, yi) * u) * (1 - v) + (k(xi, yi + 1) * (1 - u) + k(xi + 1, yi + 1) * u) * v;
 }
 export function fbm(x, y, o = 4, px = 1e6, py = 1e6) { let s = 0, a = .5, t = 0; for (let i = 0; i < o; i++) { s += a * gurultu(x, y, px, py); t += a; x *= 2; y *= 2; px *= 2; py *= 2; a *= .5; } return s / t; }
-const yum = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
+export const yum = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
 
 // ---------- dokular ----------
-function dokuYap(S, pikselFn, guc) {
+export function dokuYap(S, pikselFn, guc, isik) {
   const h = new Float32Array(S * S), c1 = document.createElement('canvas'), c2 = document.createElement('canvas');
   c1.width = c1.height = c2.width = c2.height = S;
   const a = new ImageData(S, S), n = new ImageData(S, S), p = [0, 0, 0, 0, 0];
@@ -26,30 +26,25 @@ function dokuYap(S, pikselFn, guc) {
   }
   c1.getContext('2d').putImageData(a, 0, 0); c2.getContext('2d').putImageData(n, 0, 0);
   const t = [c1, c2].map(c => { const q = new T.CanvasTexture(c); q.wrapS = q.wrapT = T.RepeatWrapping; q.anisotropy = 8; return q; });
-  t[0].colorSpace = T.SRGBColorSpace; return t;
+  t[0].colorSpace = T.SRGBColorSpace;
+  if (isik) { const c3 = document.createElement('canvas'); c3.width = c3.height = S; const e = new ImageData(S, S), q = [0, 0, 0]; for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) { isik(x / S, y / S, h[y * S + x], q); e.data.set([...q, 255], (y * S + x) * 4); } c3.getContext('2d').putImageData(e, 0, 0); const w = new T.CanvasTexture(c3); w.wrapS = w.wrapT = T.RepeatWrapping; w.colorSpace = T.SRGBColorSpace; t.push(w); }
+  return t;
 }
-export function yolDokusu(S = 896) {
-  const N = 17;
+export function yolDokusu(o, S = 768) {
+  const { N = 17, tas = [62, 62, 66], fark = 40, ort = [208, 217, 224], esik = [.5, .68], derz = .4, lav = 0, ince: G = 62 } = o;
+  const bosluk = new Float32Array(S * S); let sayac = 0;
   return dokuYap(S, (u, v, p) => {
     const wx = u * N + (fbm(u * 8, v * 8, 2, 8, 8) - .5) * .5, wy = v * N + (fbm(u * 8 + 40, v * 8, 2, 48, 8) - .5) * .5;
     let d1 = 9, d2 = 9, id = 0; const cx = Math.floor(wx), cy = Math.floor(wy);
-    for (let j = -1; j < 2; j++) for (let i = -1; i < 2; i++) {
-      const a = mod(cx + i, N), b = mod(cy + j, N), k = kar(a + 7, b + 3), dx = cx + i + .5 + (k - .5) * .62 - wx, dy = cy + j + .5 + (kar(a + 51, b + 9) - .5) * .62 - wy, d = Math.hypot(dx, dy);
-      if (d < d1) { d2 = d1; d1 = d; id = k; } else if (d < d2) d2 = d;
-    }
-    const tas = yum(.05, .2, d2 - d1), ince = fbm(u * 48, v * 48, 3, 48, 48), genis = fbm(u * 5, v * 5, 4, 5, 5);
-    const karl = Math.min(1, yum(.5, .68, genis + (1 - tas) * .2 + (ince - .5) * .2) + (1 - tas) * .4);
-    const g = (62 + id * 40 + (ince - .5) * 62) * (.42 + .58 * tas), b = 212 + ince * 40;
-    p[0] = g * .97 * (1 - karl) + b * .93 * karl; p[1] = g * (1 - karl) + b * .97 * karl; p[2] = g * 1.07 * (1 - karl) + Math.min(255, b * 1.03) * karl;
-    const ke = Math.abs(u - .5) * 2; p[3] = 255 * (1 - yum(.8, .97, ke + (fbm(u * 14, v * 14, 3, 14, 14) - .5) * .3));
-    p[4] = (tas * .8 + ince * .28 + id * .14) * (1 - karl * .6) + karl * .45;
-  }, 3.4);
+    for (let j = -1; j < 2; j++) for (let i = -1; i < 2; i++) { const a = mod(cx + i, N), b = mod(cy + j, N), k = kar(a + 7, b + 3), dx = cx + i + .5 + (k - .5) * .62 - wx, dy = cy + j + .5 + (kar(a + 51, b + 9) - .5) * .62 - wy, d = Math.hypot(dx, dy); if (d < d1) { d2 = d1; d1 = d; id = k; } else if (d < d2) d2 = d; }
+    const t = yum(.05, .2, d2 - d1), ince = fbm(u * 48, v * 48, 3, 48, 48), genis = fbm(u * 5, v * 5, 4, 5, 5);
+    const k = Math.min(1, yum(esik[0], esik[1], genis + (1 - t) * .2 + (ince - .5) * .2) + (1 - t) * derz), g = (id * fark + (ince - .5) * G), c = .42 + .58 * t, b = (ince - .5) * 40;
+    for (let i = 0; i < 3; i++) p[i] = Math.max(0, Math.min(255, (tas[i] + g) * c * (1 - k) + (ort[i] + b) * k));
+    p[3] = 255 * (1 - yum(.8, .97, Math.abs(u - .5) * 2 + (fbm(u * 14, v * 14, 3, 14, 14) - .5) * .3)); p[4] = (t * .8 + ince * .28 + id * .14) * (1 - k * .6) + k * .45; bosluk[sayac++] = t;
+  }, 3.4, lav ? (u, v, h, q) => { const t = 1 - bosluk[Math.round(v * S) * S + Math.round(u * S)], n = yum(.38, .62, fbm(u * 5 + 3, v * 5, 3, 5, 5)) * t * t; q[0] = 255 * n; q[1] = 92 * n * n; q[2] = 12 * n; } : null);
 }
-export function karDokusu(S = 512) {
-  return dokuYap(S, (u, v, p) => {
-    const a = fbm(u * 6, v * 6, 4, 6, 6), b = fbm(u * 50, v * 50, 2, 50, 50), t = 226 + a * 16 + b * 14;
-    p[0] = t * .965; p[1] = t * .985; p[2] = Math.min(255, t * 1.01); p[3] = 255; p[4] = a * 2.4 + b * .5;
-  }, 3);
+export function karDokusu(renk = [226, 231, 238], S = 512, oynak = 1) {
+  return dokuYap(S, (u, v, p) => { const a = fbm(u * 6, v * 6, 4, 6, 6), b = fbm(u * 50, v * 50, 2, 50, 50), t = 1 + ((a - .5) * .16 + (b - .5) * .13) * oynak; for (let i = 0; i < 3; i++) p[i] = Math.max(0, Math.min(255, renk[i] * t)); p[3] = 255; p[4] = a * 2.4 + b * .5; }, 3);
 }
 export function ahsapDokusu(S = 256) {
   return dokuYap(S, (u, v, p) => {
@@ -61,28 +56,28 @@ export function ahsapDokusu(S = 256) {
 // ---------- karakter parçaları ----------
 const R = new T.Color();
 // uzuv: [pivotY, pivotZ, genlik] — köşe gölgelendiricide yürüyüş salınımı
-function P(geo, renk, o = {}) {
+export function P(geo, renk, o = {}) {
   const g = geo.index ? geo.toNonIndexed() : geo; g.deleteAttribute('uv');
   if (o.s) g.scale(...(Array.isArray(o.s) ? o.s : [o.s, o.s, o.s]));
   if (o.r) g.applyMatrix4(new T.Matrix4().makeRotationFromEuler(new T.Euler(...o.r)));
   if (o.p) g.translate(...o.p);
-  const n = g.attributes.position.count, c = new Float32Array(n * 3), b = new Float32Array(n * 3), l = new Float32Array(n * 3), pos = g.attributes.position;
-  const [ru, me, pa] = [o.ru ?? .85, o.me ?? 0, o.pa ?? 0], u = o.u ?? [0, 0, 0];
+  const n = g.attributes.position.count, c = new Float32Array(n * 3), b = new Float32Array(n * 3), l = new Float32Array(n * 4), kp = new Float32Array(n * 3), pos = g.attributes.position;
+  const [ru, me, pa] = [o.ru ?? .85, o.me ?? 0, o.pa ?? 0], u = o.u ?? [0, 0, 0], kk = o.k ?? [0, 0, 0, 0];
   R.set(renk);
   for (let i = 0; i < n; i++) {
     // hafif kir/kumaş değişimi, aşağı doğru koyulaşma
     const m = pa ? 1 : (.8 + .32 * gurultu(pos.getX(i) * 17 + 50, pos.getY(i) * 17 + pos.getZ(i) * 13 + 50)) * (.72 + .28 * Math.min(1, pos.getY(i) / 1.1));
-    c.set([R.r * m, R.g * m, R.b * m], i * 3); b.set([ru, me, pa], i * 3); l.set(u, i * 3);
+    c.set([R.r * m, R.g * m, R.b * m], i * 3); b.set([ru, me, pa], i * 3); l.set([kk[3] || 0, u[0], u[1], u[2]], i * 4); kp.set([kk[0], kk[1], kk[2] || 0], i * 3);
   }
-  g.setAttribute('color', new T.BufferAttribute(c, 3)); g.setAttribute('aPbr', new T.BufferAttribute(b, 3)); g.setAttribute('aUzuv', new T.BufferAttribute(l, 3));
+  g.setAttribute('color', new T.BufferAttribute(c, 3)); g.setAttribute('aPbr', new T.BufferAttribute(b, 3)); g.setAttribute('aUzuv', new T.BufferAttribute(l, 4)); g.setAttribute('aKip', new T.BufferAttribute(kp, 3));
   return g;
 }
-const kap = (r, h, s = 8) => new T.CapsuleGeometry(r, h, 3, s), kure = (r, a = 12, b = 9) => new T.SphereGeometry(r, a, b), sil = (a, b, h, s = 10, acik = false) => new T.CylinderGeometry(a, b, h, s, 1, acik), kutu = (x, y, z) => new T.BoxGeometry(x, y, z), kon = (r, h, s = 8) => new T.ConeGeometry(r, h, s);
-const torna = (p, s = 14, a = 0, b = Math.PI * 2) => new T.LatheGeometry(p.map(q => new T.Vector2(...q)), s, a, b);
-const kivrim = (g, y0, y1, guc = .034) => { const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i), a = Math.atan2(x, z), k = 1 + guc / .3 * Math.max(0, (y1 - y) / (y1 - y0)) * (Math.sin(a * 11) + .5 * Math.sin(a * 17 + 1)); p.setXYZ(i, x * k, y, z * k); } g.computeVertexNormals(); return g; };
-const sag = (r, tepe) => torna([[r, 0], [r * .97, tepe * .35], [r * .78, tepe * .7], [r * .42, tepe * .93], [.004, tepe]], 14);
-function kurk(r, y, renk, kalin = .06, n = 13) { const o = [], k = rng(9); for (let i = 0; i < n; i++) { const a = i / n * 6.283; o.push(P(new T.IcosahedronGeometry(kalin * (.85 + k() * .5), 1), renk, { s: [1.15, .85, 1.1], p: [Math.sin(a) * r, y + (k() - .5) * .03, Math.cos(a) * r * .82], ru: 1 })); } return o; }
-function bacaklar(pantolon, cizme) {
+export const kap = (r, h, s = 7) => new T.CapsuleGeometry(r, h, 3, s), kure = (r, a = 12, b = 9) => new T.SphereGeometry(r, a, b), sil = (a, b, h, s = 10, acik = false) => new T.CylinderGeometry(a, b, h, s, 1, acik), kutu = (x, y, z) => new T.BoxGeometry(x, y, z), kon = (r, h, s = 8) => new T.ConeGeometry(r, h, s);
+export const torna = (p, s = 14, a = 0, b = Math.PI * 2) => new T.LatheGeometry(p.map(q => new T.Vector2(...q)), s, a, b);
+export const kivrim = (g, y0, y1, guc = .034) => { const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i), a = Math.atan2(x, z), k = 1 + guc / .3 * Math.max(0, (y1 - y) / (y1 - y0)) * (Math.sin(a * 11) + .5 * Math.sin(a * 17 + 1)); p.setXYZ(i, x * k, y, z * k); } g.computeVertexNormals(); return g; };
+export const sag = (r, tepe) => torna([[r, 0], [r * .97, tepe * .35], [r * .78, tepe * .7], [r * .42, tepe * .93], [.004, tepe]], 14);
+export function kurk(r, y, renk, kalin = .06, n = 13) { const o = [], k = rng(9); for (let i = 0; i < n; i++) { const a = i / n * 6.283; o.push(P(new T.IcosahedronGeometry(kalin * (.85 + k() * .5), 1), renk, { s: [1.15, .85, 1.1], p: [Math.sin(a) * r, y + (k() - .5) * .03, Math.cos(a) * r * .82], ru: 1 })); } return o; }
+export function bacaklar(pantolon, cizme) {
   const o = [];
   for (const d of [-1, 1]) {
     const u = [.78, 0, d * .62];
@@ -160,25 +155,25 @@ export function kral() {
   for (let i = 0; i < 9; i++) { const a = (i / 8 - .5) * 2.1; o.push(P(kon(.05, .42 - Math.abs(a) * .13, 6), '#c3d2de', { r: [Math.PI - .16, 0, a * .22], p: [Math.sin(a) * .1, 1.56, .07 + Math.cos(a) * .1], ru: .95 })); }
   o.push(P(torna([[.16, 1.4], [.158, 1.7], [.138, 1.86]], 12, 1.25, 3.8), '#dbe6ee', { ru: 1 }), P(new T.TorusGeometry(.142, .03, 8, 22), altin, { r: [1.57, 0, 0], p: [0, 1.86, 0], me: 1, ru: .25 }));
   for (let i = 0; i < 11; i++) { const a = i / 11 * 6.283, h = i % 2 ? .17 : .32; o.push(P(kon(.034, h, 5), buz, { r: [Math.cos(a) * .22, 0, -Math.sin(a) * .22], p: [Math.sin(a) * .155, 1.87 + h / 2, Math.cos(a) * .155], pa: .65, ru: .08 })); }
-  const u = [1.35, 0, .22];
+  const u = [1.35, 0, -1.5], ATK = [0, 3, 0, 0];
   o.push(P(kap(.09, .24), koyu, { r: [0, 0, .4], p: [.45, 1.17, .03] }), P(kap(.085, .22), zirh, { r: [1.1, 0, 0], p: [.5, .98, .13], me: .9, ru: .35 }), P(kure(.08, 9, 7), koyu, { p: [.5, .92, .28] }));
-  o.push(P(kap(.09, .24), koyu, { r: [0, 0, -.4], p: [-.45, 1.17, .03], u }), P(kap(.085, .22), zirh, { r: [1.1, 0, 0], p: [-.5, .98, .13], me: .9, ru: .35, u }), P(kure(.08, 9, 7), koyu, { p: [-.5, .92, .28], u }));
-  o.push(P(sil(.028, .032, 1.5, 8), '#4a3626', { p: [-.5, .98, .32], u }), P(new T.IcosahedronGeometry(.2, 0), '#6fc4f2', { s: [1.45, .85, .9], p: [-.5, 1.72, .32], ru: .08, pa: .35, u }));
-  for (const d of [-1, 1]) o.push(P(kon(.08, .3, 5), buz, { r: [0, 0, -d * 1.57], p: [-.5 + d * .36, 1.72, .32], pa: .6, ru: .08, u }));
+  o.push(P(kap(.09, .24), koyu, { r: [0, 0, -.4], p: [-.45, 1.17, .03], u, k: ATK }), P(kap(.085, .22), zirh, { r: [1.1, 0, 0], p: [-.5, .98, .13], me: .9, ru: .35, u, k: ATK }), P(kure(.08, 9, 7), koyu, { p: [-.5, .92, .28], u, k: ATK }));
+  o.push(P(sil(.028, .032, 1.5, 8), '#4a3626', { p: [-.5, .98, .32], u, k: ATK }), ...[-1, 1].map(d => { const s = new T.Shape(); s.moveTo(0, .1); s.lineTo(d * .34, .34); s.quadraticCurveTo(d * .52, 0, d * .34, -.36); s.lineTo(0, -.12); return P(new T.ExtrudeGeometry(s, { depth: .07, bevelSize: .025, bevelThickness: .02, bevelSegments: 1 }), '#6fc4f2', { p: [-.5, 1.62, .29], ru: .07, pa: .4, u, k: ATK }); }), P(kon(.06, .3, 5), buz, { p: [-.5, 1.88, .32], pa: .7, u, k: ATK }));
   return mergeGeometries(o);
 }
 export function karakterMalzemesi() {
   const m = new T.MeshStandardMaterial({ vertexColors: true, side: T.DoubleSide });
   m.onBeforeCompile = s => {
     s.vertexShader = s.vertexShader.replace('#include <common>', `#include <common>
-attribute vec3 aPbr; attribute vec3 aUzuv; attribute vec2 aAnim; varying vec3 vPbr; varying float vParla; varying vec3 vYer;
-vec3 don(vec3 p, float a){float c=cos(a),n=sin(a);return vec3(p.x,c*p.y-n*p.z,n*p.y+c*p.z);}`)
+attribute vec3 aPbr; attribute vec4 aUzuv; attribute vec3 aKip; attribute vec4 aAnim; varying vec3 vPbr; varying float vParla; varying float vDurum; varying vec3 vYer;
+vec3 don(vec3 p, float a){float c=cos(a),n=sin(a); if(aKip.x<.5) return vec3(p.x,c*p.y-n*p.z,n*p.y+c*p.z); if(aKip.x<1.5) return vec3(c*p.x+n*p.z,p.y,c*p.z-n*p.x); return vec3(c*p.x-n*p.y,n*p.x+c*p.y,p.z);}`)
       .replace('#include <beginnormal_vertex>', `#include <beginnormal_vertex>
-float ac = aUzuv.z*sin(aAnim.x); objectNormal = don(objectNormal, ac); vPbr=aPbr; vParla=aAnim.y; vYer=position;`)
-      .replace('#include <begin_vertex>', `vec3 pv = vec3(0., aUzuv.x, aUzuv.y); vec3 transformed = don(position-pv, ac)+pv;`);
-    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vPbr; varying float vParla; varying vec3 vYer;\nfloat hs(vec3 p){p=fract(p*.3183+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}\nfloat ns(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(hs(i),hs(i+vec3(1,0,0)),f.x),mix(hs(i+vec3(0,1,0)),hs(i+vec3(1,1,0)),f.x),f.y),mix(mix(hs(i+vec3(0,0,1)),hs(i+vec3(1,0,1)),f.x),mix(hs(i+vec3(0,1,1)),hs(i+vec3(1,1,1)),f.x),f.y),f.z);}')
+float yr = sin(aAnim.x+aKip.z); float ac = aUzuv.w*(aKip.y<.5?yr:aKip.y<1.5?aAnim.z:.22*yr+aAnim.z); objectNormal = don(objectNormal, ac); vPbr=aPbr; vParla=aAnim.y; vDurum=aAnim.w; vYer=position;`)
+      .replace('#include <begin_vertex>', `vec3 transformed = don(position-aUzuv.xyz, ac)+aUzuv.xyz;`);
+    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vPbr; varying float vParla; varying float vDurum; varying vec3 vYer;\nfloat hs(vec3 p){p=fract(p*.3183+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}\nfloat ns(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(hs(i),hs(i+vec3(1,0,0)),f.x),mix(hs(i+vec3(0,1,0)),hs(i+vec3(1,1,0)),f.x),f.y),mix(mix(hs(i+vec3(0,0,1)),hs(i+vec3(1,0,1)),f.x),mix(hs(i+vec3(0,1,1)),hs(i+vec3(1,1,1)),f.x),f.y),f.z);}')
       .replace('#include <color_fragment>', `#include <color_fragment>
-float dk = ns(vYer*46.), dg = ns(vYer*11.); diffuseColor.rgb *= mix(.62+.42*dk+.34*dg, .8+.2*dk+.12*dg, vPbr.y);`)
+float dk = ns(vYer*46.), dg = ns(vYer*11.); diffuseColor.rgb *= mix(.62+.42*dk+.34*dg, .8+.2*dk+.12*dg, vPbr.y);
+if(vDurum>.5&&vDurum<1.5) diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.45,.78,1.),.62); else if(vDurum>1.5&&vDurum<2.5) diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.3,.8,.15),.4); else if(vDurum>2.5){ vec2 q=floor(gl_FragCoord.xy); if(mod(q.x+q.y*2.,3.)<vDurum-2.5) discard; }`)
       .replace('#include <roughnessmap_fragment>', 'float roughnessFactor = clamp(vPbr.x + (dg-.4)*.35*vPbr.y, .06, 1.);')
       .replace('#include <metalnessmap_fragment>', 'float metalnessFactor = vPbr.y;')
       .replace('#include <emissivemap_fragment>', `float kenar = pow(1.-saturate(dot(normal, normalize(vViewPosition))), 3.);
@@ -188,7 +183,7 @@ totalEmissiveRadiance += diffuseColor.rgb*vPbr.z + vec3(1.,.8,.55)*vParla*.3 + v
 }
 
 // ---------- çevre ----------
-function renkle(g, fn) { g = g.index ? g.toNonIndexed() : g; g.computeVertexNormals(); g.deleteAttribute('uv'); const p = g.attributes.position, n = g.attributes.normal, c = new Float32Array(p.count * 3); for (let i = 0; i < p.count; i++) { fn(R, n.getY(i), p.getX(i), p.getY(i), p.getZ(i)); c.set([R.r, R.g, R.b], i * 3); } g.setAttribute('color', new T.BufferAttribute(c, 3)); return g; }
+export function renkle(g, fn) { g = g.index ? g.toNonIndexed() : g; g.computeVertexNormals(); g.deleteAttribute('uv'); const p = g.attributes.position, n = g.attributes.normal, c = new Float32Array(p.count * 3); for (let i = 0; i < p.count; i++) { fn(R, n.getY(i), p.getX(i), p.getY(i), p.getZ(i)); c.set([R.r, R.g, R.b], i * 3); } g.setAttribute('color', new T.BufferAttribute(c, 3)); return g; }
 export function cam(tohum) {
   const k = rng(tohum), o = [], kat = 9;
   o.push(renkle(sil(.05, .15, 1.4, 7).translate(0, .7, 0), r => r.set('#3a2a20')));
@@ -208,31 +203,26 @@ export function cam(tohum) {
   o.push(renkle(kon(.14, .6, 6).translate(0, 5.05, 0), r => r.set('#e8f0f7')));
   return mergeGeometries(o);
 }
-export function kaya(tohum) {
+export function kaya(tohum, taban = '#5b626b', ust = '#eaf2f9', esik = .45, sivri = 0) {
   const g = new T.IcosahedronGeometry(1, 3), p = g.attributes.position;
-  for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i), d = .62 + .55 * fbm(x * 1.5 + tohum * 7 + 20, y * 1.7 + z * 1.3 + 20, 3) + .1 * gurultu(x * 6 + 30, z * 6 + y * 5 + 30); p.setXYZ(i, x * d * 1.2, Math.max(-.25, y * d * .85), z * d); }
-  return renkle(g, (r, n, x, y) => r.set('#5b626b').multiplyScalar(.75 + .5 * gurultu(x * 5 + 9, y * 6 + 9)).lerp(new T.Color('#eaf2f9'), yum(.45, .75, n)));
+  for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i), d = .62 + .55 * fbm(x * 1.5 + tohum * 7 + 20, y * 1.7 + z * 1.3 + 20, 3) + .1 * gurultu(x * 6 + 30, z * 6 + y * 5 + 30); p.setXYZ(i, x * d * 1.2, Math.max(-.25, y * d * (.85 + sivri * Math.max(0, y) * 1.6)), z * d); if (sivri) { const s = 1 - Math.max(0, y) * .55; p.setX(i, p.getX(i) * s); p.setZ(i, p.getZ(i) * s); } }
+  return renkle(g, (r, n, x, y) => r.set(taban).multiplyScalar(.75 + .5 * gurultu(x * 5 + 9, y * 6 + 9)).lerp(new T.Color(ust), yum(esik, esik + .3, n)));
 }
-export function zeminYukseklik(x, z, L) {
-  const a = Math.abs(x), e = yum(4.4, 7, a), f = 9, n = fbm(x * .22 + 30, z / L * f, 4, 1e6, f), t = fbm(x * .07 + 60, z / L * 3, 3, 1e6, 3);
-  return -.03 + e * (.15 + n * .9) + Math.pow(Math.max(0, a - 7) / 9, 1.4) * (.7 + t * 3.4) - (1 - e) * .02;
-}
-export function zemin(L) {
+export function zemin(L, yukseklik) {
   const g = new T.PlaneGeometry(64, L, 76, 48); g.rotateX(-Math.PI / 2); const p = g.attributes.position, uv = g.attributes.uv;
-  for (let i = 0; i < p.count; i++) { const s = p.getX(i) / 32, x = Math.sign(s) * Math.pow(Math.abs(s), 1.7) * 32; p.setXYZ(i, x, zeminYukseklik(x, p.getZ(i), L), p.getZ(i)); uv.setXY(i, x / 6, p.getZ(i) / 6); }
+  for (let i = 0; i < p.count; i++) { const s = p.getX(i) / 32, x = Math.sign(s) * Math.pow(Math.abs(s), 1.7) * 32; p.setXYZ(i, x, yukseklik(x, p.getZ(i)), p.getZ(i)); uv.setXY(i, x / 6, p.getZ(i) / 6); }
   g.computeVertexNormals();
-  // döşeme dikişi görünmesin
   const n = g.attributes.normal, c = 77; for (let i = 0; i < c; i++) { const b = 48 * c + i, v = new T.Vector3(n.getX(i) + n.getX(b), n.getY(i) + n.getY(b), n.getZ(i) + n.getZ(b)).normalize(); n.setXYZ(i, v.x, v.y, v.z); n.setXYZ(b, v.x, v.y, v.z); }
   return g;
 }
-export function daglar(tohum, W, H, D) {
+export function daglar(tohum, W, H, D, taban = '#49566a', ust = '#f0f6fc', esik = .42) {
   const g = new T.PlaneGeometry(W, D, 130, 34); g.rotateX(-Math.PI / 2); const p = g.attributes.position;
   for (let i = 0; i < p.count; i++) {
     const x = p.getX(i), z = p.getZ(i), q = 1 - Math.abs(z) / (D / 2); let s = 0, a = .55, f = .035;
     for (let j = 0; j < 5; j++) { s += a * (1 - Math.abs(gurultu(x * f + tohum * 31 + 200, z * f + 200) * 2 - 1)); a *= .48; f *= 2.05; }
     p.setY(i, Math.pow(q, .8) * Math.pow(s, 1.9) * H * (.55 + .45 * Math.min(1, Math.abs(x) / 28)) - 3);
   }
-  return renkle(g, (r, n, x, y, z) => r.set('#49566a').lerp(new T.Color('#f0f6fc'), yum(.42, .7, n + (gurultu(x * .4 + 90, z * .4 + 90) - .5) * .25)));
+  return renkle(g, (r, n, x, y, z) => r.set(taban).lerp(new T.Color(ust), yum(esik, esik + .28, n + (gurultu(x * .4 + 90, z * .4 + 90) - .5) * .25)));
 }
 export function kale() {
   const o = [], tas = '#6d7683', B = (g, x, y, z, c = tas) => { g.translate(x, y, z); o.push(renkle(g, (r, n, a, b, d) => r.set(c).multiplyScalar(.75 + .45 * gurultu(a * 1.7 + 70, b * 2.2 + d + 70)).lerp(new T.Color('#eef5fb'), n > .8 ? .95 : 0))); };

@@ -1,0 +1,140 @@
+{
+ "bolum": 13,
+ "dunya": "orman",
+ "ad": "Örümcek Yuvası",
+ "gorev": "av",
+ "giris": "Ağlar seni yavaşlatır. Yere düşmeden kaç.",
+ "bitis": "Yuva temizlendi.",
+ "harita": {
+  "model": "magara",
+  "tohum": 486
+ },
+ "uzunluk": 188,
+ "hiz": 3.6,
+ "zorluk": 6.07,
+ "hasarK": 1.14,
+ "baslangic": {
+  "okcu": 14,
+  "kilic": 6,
+  "sifaci": 2,
+  "buyucu": 1
+ },
+ "askerNoktalari": [
+  {
+   "m": 36,
+   "tip": "fici",
+   "x": 1.9,
+   "can": 13,
+   "kazanc": 6,
+   "asker": "kilic"
+  },
+  {
+   "m": 64,
+   "tip": "kafes",
+   "x": -2,
+   "can": 15,
+   "kazanc": 7,
+   "asker": "okcu"
+  },
+  {
+   "m": 98,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 6,
+     "asker": "buyucu"
+    },
+    {
+     "arti": 11
+    }
+   ]
+  },
+  {
+   "m": 124,
+   "tip": "kafes",
+   "x": 2.2,
+   "can": 15,
+   "kazanc": 5,
+   "asker": "sifaci"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 26,
+   "dusman": "orumcek",
+   "n": 2
+  },
+  {
+   "m": 50,
+   "dusman": "orumcek",
+   "n": 3,
+   "dizi": "yan"
+  },
+  {
+   "m": 76,
+   "dusman": "orumcek",
+   "n": 4,
+   "dizi": "tek"
+  },
+  {
+   "m": 112,
+   "dusman": "orumcek",
+   "n": 4,
+   "dizi": "yan",
+   "gen": 6
+  },
+  {
+   "m": 137,
+   "dusman": "orumcek",
+   "n": 5,
+   "dizi": "v"
+  },
+  {
+   "m": 166,
+   "dusman": "orumcek",
+   "n": 6,
+   "dizi": "sacik"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 136,
+   "tip": "varil",
+   "x": -1,
+   "can": 3
+  },
+  {
+   "m": 150,
+   "tip": "sandik",
+   "x": 0,
+   "can": 9,
+   "altin": 40,
+   "gez": 1.1
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 86,
+   "x": 0,
+   "guc": "kalkan"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 88,
+  "sandik": null
+ },
+ "muzik": "orman",
+ "ortam": "orman",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "orumcek"
+ ]
+}

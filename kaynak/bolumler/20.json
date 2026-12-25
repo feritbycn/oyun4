@@ -1,0 +1,86 @@
+{
+ "bolum": 20,
+ "dunya": "orman",
+ "ad": "Kadim Ağaç Devi",
+ "gorev": "boss",
+ "giris": "Toprak sarsılıyor. Orman uyanıyor.",
+ "bitis": "Dev yıkıldı. Lanetli Orman yeniden yeşerdi.",
+ "harita": {
+  "model": "arena",
+  "tohum": 745
+ },
+ "uzunluk": 70,
+ "hiz": 3.6,
+ "zorluk": 7.58,
+ "hasarK": 0.5,
+ "baslangic": {
+  "okcu": 22,
+  "kilic": 8,
+  "kalkan": 4,
+  "buyucu": 3,
+  "sifaci": 3
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 0,
+   "can": 15,
+   "kazanc": 8,
+   "asker": "okcu"
+  },
+  {
+   "m": 46,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 14
+    },
+    {
+     "arti": 6,
+     "asker": "bombaci"
+    }
+   ]
+  },
+  {
+   "m": 56,
+   "tip": "fici",
+   "x": 2,
+   "can": 15,
+   "kazanc": 5,
+   "asker": "sifaci"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 32,
+   "dusman": "fidan",
+   "n": 6,
+   "dizi": "v"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [],
+ "boss": {
+  "id": "agac",
+  "sure": 50,
+  "beklenen": 114
+ },
+ "kazanma": "Boss yenilir",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 390,
+  "sandik": "ozel"
+ },
+ "muzik": "boss",
+ "ortam": "orman",
+ "reklam": {
+  "gecis": false,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "fidan"
+ ]
+}

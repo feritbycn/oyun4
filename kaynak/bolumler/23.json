@@ -1,0 +1,190 @@
+{
+ "bolum": 23,
+ "dunya": "col",
+ "ad": "Kum Fırtınası",
+ "gorev": "hayatta",
+ "giris": "Fırtına görüşü kapatıyor. Kırmızı işaretleri izle.",
+ "bitis": "Fırtına dindi.",
+ "harita": {
+  "model": "acik",
+  "tohum": 856
+ },
+ "uzunluk": 232,
+ "hiz": 3.6,
+ "zorluk": 14.64,
+ "hasarK": 1.34,
+ "baslangic": {
+  "okcu": 20,
+  "kilic": 8,
+  "kalkan": 5,
+  "buyucu": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 22,
+   "tip": "fici",
+   "x": 0,
+   "can": 15,
+   "kazanc": 7,
+   "asker": "okcu"
+  },
+  {
+   "m": 82,
+   "tip": "fici",
+   "x": -2,
+   "can": 16,
+   "kazanc": 8,
+   "asker": "okcu"
+  },
+  {
+   "m": 120,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "carp": 2,
+     "sinir": 18
+    },
+    {
+     "arti": 13
+    }
+   ]
+  },
+  {
+   "m": 186,
+   "tip": "fici",
+   "x": 1.8,
+   "can": 17,
+   "kazanc": 8,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [
+  {
+   "m": 48,
+   "gor": "mizrak",
+   "x": -1.8,
+   "r": 1.1,
+   "derin": 0.8,
+   "periyot": 2.6,
+   "oranAcik": 0.45,
+   "faz": 0,
+   "oran": 0.06
+  },
+  {
+   "m": 72,
+   "gor": "mizrak",
+   "x": 1.8,
+   "r": 1.3,
+   "derin": 0.8,
+   "periyot": 2.6,
+   "oranAcik": 0.45,
+   "faz": 0,
+   "oran": 0.06
+  },
+  {
+   "m": 108,
+   "gor": "mizrak",
+   "x": 0,
+   "r": 1.4,
+   "derin": 0.8,
+   "periyot": 2.6,
+   "oranAcik": 0.45,
+   "faz": 0,
+   "oran": 0.06
+  },
+  {
+   "m": 156,
+   "gor": "mizrak",
+   "x": -2,
+   "r": 1.2,
+   "derin": 0.8,
+   "periyot": 2.6,
+   "oranAcik": 0.45,
+   "faz": 0,
+   "oran": 0.06
+  },
+  {
+   "m": 160,
+   "gor": "mizrak",
+   "x": 2,
+   "r": 1.2,
+   "derin": 0.8,
+   "periyot": 2.6,
+   "oranAcik": 0.45,
+   "faz": 1.3,
+   "oran": 0.06
+  }
+ ],
+ "dalgalar": [
+  {
+   "m": 36,
+   "dusman": "iskelet",
+   "n": 6,
+   "dizi": "sira"
+  },
+  {
+   "m": 60,
+   "dusman": "akrep",
+   "n": 5,
+   "dizi": "tek"
+  },
+  {
+   "m": 96,
+   "dusman": "iskelet",
+   "n": 8,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 134,
+   "dusman": "akrep",
+   "n": 7,
+   "dizi": "yan"
+  },
+  {
+   "m": 172,
+   "dusman": "mumya",
+   "n": 5,
+   "dizi": "v"
+  },
+  {
+   "m": 200,
+   "dusman": "iskelet",
+   "n": 8,
+   "dizi": "sacik"
+  },
+  {
+   "m": 218,
+   "dusman": "akrep",
+   "n": 7,
+   "dizi": "zikzak"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 146,
+   "x": 0,
+   "guc": "kalkan"
+  }
+ ],
+ "boss": null,
+ "sis": 1,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 128,
+  "sandik": null
+ },
+ "muzik": "col",
+ "ortam": "col",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "iskelet",
+  "akrep",
+  "mumya"
+ ]
+}

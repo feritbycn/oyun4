@@ -1,0 +1,173 @@
+{
+ "bolum": 48,
+ "dunya": "karanlik",
+ "ad": "İki Cepheli Savaş",
+ "gorev": "cephe",
+ "giris": "Sol ve sağ cephe aynı anda çöküyor. Müttefiklere yetiş.",
+ "bitis": "İki cephe de tuttu.",
+ "harita": {
+  "model": "sur",
+  "tohum": 1781
+ },
+ "uzunluk": 62,
+ "hiz": 3.6,
+ "zorluk": 4.36,
+ "hasarK": 1.84,
+ "baslangic": {
+  "okcu": 42,
+  "kilic": 15,
+  "kalkan": 11,
+  "buyucu": 7,
+  "sifaci": 5,
+  "suvari": 4
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 2,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 26,
+   "tip": "fici",
+   "x": -2,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "kilic"
+  },
+  {
+   "m": 40,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 19
+    },
+    {
+     "arti": 8,
+     "asker": "suvari"
+    }
+   ]
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [],
+ "yapilar": [],
+ "duraklar": [
+  {
+   "m": 58,
+   "dalgalar": [
+    [
+     {
+      "dusman": "golge",
+      "n": 9,
+      "yon": "solon",
+      "t": 0
+     },
+     {
+      "dusman": "golge",
+      "n": 9,
+      "yon": "sagon",
+      "t": 3
+     }
+    ],
+    [
+     {
+      "dusman": "iskelet",
+      "n": 7,
+      "yon": "sagon",
+      "t": 0
+     },
+     {
+      "dusman": "goblin",
+      "n": 7,
+      "yon": "solon",
+      "t": 4
+     },
+     {
+      "dusman": "patlayan",
+      "n": 3,
+      "yon": "on",
+      "t": 8
+     }
+    ],
+    [
+     {
+      "dusman": "hayalet",
+      "n": 6,
+      "yon": "solon",
+      "t": 0
+     },
+     {
+      "dusman": "ates",
+      "n": 7,
+      "yon": "sagon",
+      "t": 4
+     },
+     {
+      "dusman": "sovalye",
+      "n": 2,
+      "yon": "on",
+      "t": 8
+     }
+    ],
+    [
+     {
+      "dusman": "golge",
+      "n": 7,
+      "yon": "sol",
+      "t": 0
+     },
+     {
+      "dusman": "golge",
+      "n": 7,
+      "yon": "sag",
+      "t": 5
+     },
+     {
+      "dusman": "demir",
+      "n": 1,
+      "yon": "solon",
+      "t": 7
+     },
+     {
+      "dusman": "demir",
+      "n": 1,
+      "yon": "sagon",
+      "t": 8
+     }
+    ]
+   ],
+   "koru": {
+    "ad": "Müttefik birlikler",
+    "can": 260
+   }
+  }
+ ],
+ "gucler": [],
+ "boss": null,
+ "kazanma": "Bütün dalgalar püskürtülür",
+ "kaybetme": "Ordu tükenir veya müttefikler düşer",
+ "odul": {
+  "altin": 228,
+  "sandik": null
+ },
+ "muzik": "karanlik",
+ "ortam": "karanlik",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "golge",
+  "iskelet",
+  "goblin",
+  "patlayan",
+  "hayalet",
+  "ates",
+  "sovalye",
+  "demir"
+ ]
+}

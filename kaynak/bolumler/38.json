@@ -1,0 +1,163 @@
+{
+ "bolum": 38,
+ "dunya": "ates",
+ "ad": "Madenci Kurtarma",
+ "gorev": "kurtarma",
+ "giris": "Madenciler lavın ortasında. Zincirleri kır.",
+ "bitis": "Bütün madenciler gün ışığında.",
+ "harita": {
+  "model": "lav",
+  "tohum": 1411
+ },
+ "uzunluk": 236,
+ "hiz": 3.6,
+ "zorluk": 23.94,
+ "hasarK": 1.64,
+ "baslangic": {
+  "okcu": 32,
+  "kilic": 10,
+  "kalkan": 7,
+  "buyucu": 5
+ },
+ "askerNoktalari": [
+  {
+   "m": 26,
+   "tip": "kafes",
+   "x": -2.8,
+   "can": 17,
+   "kazanc": 8,
+   "asker": "bombaci",
+   "lav": 1
+  },
+  {
+   "m": 56,
+   "tip": "kafes",
+   "x": 2.8,
+   "can": 17,
+   "kazanc": 9,
+   "asker": "okcu",
+   "lav": 1
+  },
+  {
+   "m": 96,
+   "tip": "kafes",
+   "x": -2.8,
+   "can": 18,
+   "kazanc": 8,
+   "asker": "kilic",
+   "lav": 1
+  },
+  {
+   "m": 134,
+   "tip": "kafes",
+   "x": 2.8,
+   "can": 18,
+   "kazanc": 6,
+   "asker": "sifaci",
+   "lav": 1
+  },
+  {
+   "m": 174,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "carp": 2,
+     "sinir": 24
+    },
+    {
+     "arti": 16
+    }
+   ]
+  },
+  {
+   "m": 188,
+   "tip": "kafes",
+   "x": 0,
+   "can": 20,
+   "kazanc": 10,
+   "asker": "bombaci",
+   "lav": 1
+  }
+ ],
+ "tehlikeler": [
+  {
+   "m": 68,
+   "gor": "cokme",
+   "x": -1.6,
+   "r": 1.6,
+   "derin": 1.8
+  },
+  {
+   "m": 146,
+   "gor": "cokme",
+   "x": 1.6,
+   "r": 1.7,
+   "derin": 1.8
+  }
+ ],
+ "dalgalar": [
+  {
+   "m": 40,
+   "dusman": "ates",
+   "n": 7,
+   "dizi": "tek"
+  },
+  {
+   "m": 80,
+   "dusman": "patlayan",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 118,
+   "dusman": "ejder",
+   "n": 5,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 158,
+   "dusman": "demir",
+   "n": 2
+  },
+  {
+   "m": 204,
+   "dusman": "ates",
+   "n": 10,
+   "dizi": "sacik"
+  },
+  {
+   "m": 222,
+   "dusman": "patlayan",
+   "n": 7,
+   "dizi": "zikzak"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 106,
+   "x": 0,
+   "guc": "enerji"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 188,
+  "sandik": null
+ },
+ "muzik": "ates",
+ "ortam": "ates",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "ates",
+  "patlayan",
+  "ejder",
+  "demir"
+ ]
+}

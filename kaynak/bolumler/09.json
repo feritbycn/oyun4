@@ -1,0 +1,153 @@
+{
+ "bolum": 9,
+ "dunya": "donmus",
+ "ad": "Kale Kuşatması",
+ "gorev": "kusatma",
+ "giris": "Koçbaşını kapıya kadar koru.",
+ "bitis": "Kapı kırıldı, kale bizim.",
+ "harita": {
+  "model": "kale",
+  "tohum": 338
+ },
+ "uzunluk": 188,
+ "hiz": 3.6,
+ "zorluk": 1.63,
+ "hasarK": 1.06,
+ "baslangic": {
+  "okcu": 13,
+  "kilic": 6,
+  "kalkan": 2,
+  "buyucu": 1
+ },
+ "askerNoktalari": [
+  {
+   "m": 38,
+   "tip": "fici",
+   "x": -2.3,
+   "can": 13,
+   "kazanc": 6,
+   "asker": "okcu"
+  },
+  {
+   "m": 64,
+   "tip": "fici",
+   "x": 2.3,
+   "can": 13,
+   "kazanc": 5,
+   "asker": "kilic"
+  },
+  {
+   "m": 98,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 10
+    },
+    {
+     "arti": 4,
+     "asker": "buyucu"
+    }
+   ]
+  },
+  {
+   "m": 140,
+   "tip": "fici",
+   "x": 1.8,
+   "can": 13,
+   "kazanc": 6,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 28,
+   "dusman": "asker",
+   "n": 4,
+   "eskort": 1,
+   "dizi": "sira"
+  },
+  {
+   "m": 52,
+   "dusman": "kurt",
+   "n": 4,
+   "dizi": "yan",
+   "eskort": 1
+  },
+  {
+   "m": 86,
+   "dusman": "kalkanli",
+   "n": 3,
+   "eskort": 1
+  },
+  {
+   "m": 112,
+   "dusman": "asker",
+   "n": 6,
+   "dizi": "v",
+   "eskort": 1
+  },
+  {
+   "m": 128,
+   "dusman": "kurt",
+   "n": 5,
+   "dizi": "yan",
+   "eskort": 1
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 80,
+   "tip": "barikat",
+   "x": 0,
+   "can": 38,
+   "dur": 7,
+   "gen": 9
+  },
+  {
+   "m": 178,
+   "tip": "kapi",
+   "x": 0,
+   "can": 150,
+   "dur": 9,
+   "gen": 9,
+   "son": 1,
+   "uret": {
+    "tipler": [
+     "asker",
+     "asker",
+     "kalkanli"
+    ],
+    "ara": 1.9,
+    "max": 14
+   }
+  }
+ ],
+ "duraklar": [],
+ "gucler": [],
+ "boss": null,
+ "eskort": {
+  "ad": "Koçbaşı",
+  "tip": "kocbasi",
+  "koc": 1,
+  "x": 0,
+  "can": 120
+ },
+ "kazanma": "Kale kapısı kırılır",
+ "kaybetme": "Ordu tükenir veya koçbaşı yok edilir",
+ "odul": {
+  "altin": 72,
+  "sandik": null
+ },
+ "muzik": "donmus",
+ "ortam": "donmus",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "asker",
+  "kurt",
+  "kalkanli"
+ ]
+}

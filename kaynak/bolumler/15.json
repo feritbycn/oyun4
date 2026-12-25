@@ -1,0 +1,146 @@
+{
+ "bolum": 15,
+ "dunya": "orman",
+ "ad": "Goblin Kampı",
+ "gorev": "kamp",
+ "giris": "Çadırlar yıkılana kadar goblinler tükenmez.",
+ "bitis": "Üç çadır da küle döndü.",
+ "harita": {
+  "model": "kamp",
+  "tohum": 560
+ },
+ "uzunluk": 176,
+ "hiz": 3.6,
+ "zorluk": 2.05,
+ "hasarK": 1.18,
+ "baslangic": {
+  "okcu": 16,
+  "kilic": 7,
+  "kalkan": 2,
+  "suvari": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 0,
+   "can": 14,
+   "kazanc": 6,
+   "asker": "okcu"
+  },
+  {
+   "m": 70,
+   "tip": "fici",
+   "x": 2.2,
+   "can": 14,
+   "kazanc": 6,
+   "asker": "kilic"
+  },
+  {
+   "m": 112,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 11
+    },
+    {
+     "arti": 4,
+     "asker": "buyucu"
+    }
+   ]
+  },
+  {
+   "m": 130,
+   "tip": "fici",
+   "x": -2,
+   "can": 15,
+   "kazanc": 7,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 32,
+   "dusman": "goblin",
+   "n": 5,
+   "dizi": "v"
+  },
+  {
+   "m": 146,
+   "dusman": "goblin",
+   "n": 8,
+   "dizi": "yan"
+  },
+  {
+   "m": 164,
+   "dusman": "goblin",
+   "n": 6,
+   "dizi": "sira"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 58,
+   "tip": "cadir",
+   "x": -2.7,
+   "can": 34,
+   "dur": 11,
+   "uret": {
+    "tip": "goblin",
+    "ara": 2.6
+   }
+  },
+  {
+   "m": 94,
+   "tip": "cadir",
+   "x": 2.7,
+   "can": 36,
+   "dur": 11,
+   "uret": {
+    "tip": "goblin",
+    "ara": 2.5
+   }
+  },
+  {
+   "m": 160,
+   "tip": "cadir",
+   "x": 0,
+   "can": 48,
+   "dur": 12,
+   "uret": {
+    "tipler": [
+     "goblin",
+     "goblin",
+     "kalkanli"
+    ],
+    "ara": 2.1
+   }
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 102,
+   "x": 0,
+   "guc": "ofke"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Bütün çadırlar yıkılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 96,
+  "sandik": null
+ },
+ "muzik": "orman",
+ "ortam": "orman",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "goblin",
+  "kalkanli"
+ ]
+}

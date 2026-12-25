@@ -1,0 +1,181 @@
+{
+ "bolum": 32,
+ "dunya": "ates",
+ "ad": "Lav Köprüsü",
+ "gorev": "kopru",
+ "giris": "Kızaran taşlar çökecek. Sağlam taşı bul.",
+ "bitis": "Köprü arkandan çöktü ama sen geçtin.",
+ "harita": {
+  "model": "kopru",
+  "tohum": 1189
+ },
+ "uzunluk": 232,
+ "hiz": 3.6,
+ "zorluk": 20.22,
+ "hasarK": 1.52,
+ "baslangic": {
+  "okcu": 27,
+  "kilic": 9,
+  "kalkan": 6,
+  "sifaci": 4
+ },
+ "askerNoktalari": [
+  {
+   "m": 34,
+   "tip": "fici",
+   "x": 1.9,
+   "can": 15,
+   "kazanc": 8,
+   "asker": "okcu"
+  },
+  {
+   "m": 80,
+   "tip": "fici",
+   "x": 0,
+   "can": 16,
+   "kazanc": 8,
+   "asker": "okcu"
+  },
+  {
+   "m": 120,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "carp": 2,
+     "sinir": 22
+    },
+    {
+     "arti": 15
+    }
+   ]
+  },
+  {
+   "m": 188,
+   "tip": "fici",
+   "x": -2,
+   "can": 17,
+   "kazanc": 9,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [
+  {
+   "m": 24,
+   "gor": "cokme",
+   "x": -1.8,
+   "r": 1.6,
+   "derin": 1.6
+  },
+  {
+   "m": 46,
+   "gor": "cokme",
+   "x": 1.7,
+   "r": 1.7,
+   "derin": 1.8
+  },
+  {
+   "m": 70,
+   "gor": "cokme",
+   "x": 0,
+   "r": 1.5,
+   "derin": 1.8
+  },
+  {
+   "m": 92,
+   "gor": "cokme",
+   "x": -2.4,
+   "r": 1.2,
+   "derin": 2
+  },
+  {
+   "m": 92,
+   "gor": "cokme",
+   "x": 2.4,
+   "r": 1.2,
+   "derin": 2
+  },
+  {
+   "m": 132,
+   "gor": "cokme",
+   "x": 1.6,
+   "r": 1.8,
+   "derin": 2
+  },
+  {
+   "m": 141,
+   "gor": "cokme",
+   "x": -1.6,
+   "r": 1.8,
+   "derin": 2
+  },
+  {
+   "m": 176,
+   "gor": "cokme",
+   "x": 0,
+   "r": 1.7,
+   "derin": 2
+  }
+ ],
+ "dalgalar": [
+  {
+   "m": 56,
+   "dusman": "ates",
+   "n": 6,
+   "dizi": "tek"
+  },
+  {
+   "m": 106,
+   "dusman": "ates",
+   "n": 8,
+   "dizi": "sira",
+   "en": 3
+  },
+  {
+   "m": 154,
+   "dusman": "kalkanli",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 202,
+   "dusman": "ates",
+   "n": 9,
+   "dizi": "zikzak"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 224,
+   "tip": "barikat",
+   "x": 0,
+   "can": 90,
+   "dur": 8,
+   "gen": 9
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 166,
+   "x": 2,
+   "guc": "sifa"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 164,
+  "sandik": null
+ },
+ "muzik": "ates",
+ "ortam": "ates",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "ates",
+  "kalkanli"
+ ]
+}

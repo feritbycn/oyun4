@@ -1,0 +1,143 @@
+{
+ "bolum": 8,
+ "dunya": "donmus",
+ "ad": "Okçu Kuleleri",
+ "gorev": "kule",
+ "giris": "Kuleler nişan alıyor. Kırmızı halkadan çık.",
+ "bitis": "Kuleler sustu.",
+ "harita": {
+  "model": "vadi",
+  "tohum": 301
+ },
+ "uzunluk": 172,
+ "hiz": 3.6,
+ "zorluk": 3.79,
+ "hasarK": 1.04,
+ "baslangic": {
+  "okcu": 11,
+  "kilic": 4,
+  "kalkan": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 18,
+   "tip": "fici",
+   "x": 0,
+   "can": 11,
+   "kazanc": 4,
+   "asker": "buyucu"
+  },
+  {
+   "m": 60,
+   "tip": "fici",
+   "x": 2,
+   "can": 13,
+   "kazanc": 6,
+   "asker": "okcu"
+  },
+  {
+   "m": 104,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 8
+    },
+    {
+     "arti": 3,
+     "asker": "buyucu"
+    }
+   ]
+  },
+  {
+   "m": 146,
+   "tip": "fici",
+   "x": 0,
+   "can": 13,
+   "kazanc": 5,
+   "asker": "kalkan"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 48,
+   "dusman": "asker",
+   "n": 4,
+   "x": 1.2
+  },
+  {
+   "m": 84,
+   "dusman": "kalkanli",
+   "n": 3,
+   "x": -1.5
+  },
+  {
+   "m": 134,
+   "dusman": "asker",
+   "n": 5,
+   "dizi": "sira"
+  },
+  {
+   "m": 162,
+   "dusman": "kurt",
+   "n": 5,
+   "dizi": "yan"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 38,
+   "tip": "kule",
+   "x": -4.3,
+   "can": 22,
+   "dur": 9
+  },
+  {
+   "m": 78,
+   "tip": "kule",
+   "x": 4.3,
+   "can": 24,
+   "dur": 9
+  },
+  {
+   "m": 124,
+   "tip": "kule",
+   "x": -4.3,
+   "can": 22,
+   "dur": 9
+  },
+  {
+   "m": 127,
+   "tip": "kule",
+   "x": 4.3,
+   "can": 22,
+   "dur": 12
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 94,
+   "x": -2,
+   "guc": "enerji"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 68,
+  "sandik": null
+ },
+ "muzik": "donmus",
+ "ortam": "donmus",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "asker",
+  "kalkanli",
+  "kurt"
+ ]
+}

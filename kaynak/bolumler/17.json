@@ -1,0 +1,143 @@
+{
+ "bolum": 17,
+ "dunya": "orman",
+ "ad": "Orman Büyücüleri",
+ "gorev": "av",
+ "giris": "Büyücüler yaraları kapatıyor. Önce onları düşür.",
+ "bitis": "Yeşil alev söndü.",
+ "harita": {
+  "model": "tapinak",
+  "tohum": 634
+ },
+ "uzunluk": 190,
+ "hiz": 3.6,
+ "zorluk": 10.52,
+ "hasarK": 1.22,
+ "baslangic": {
+  "okcu": 17,
+  "kilic": 7,
+  "kalkan": 3,
+  "bombaci": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": -2,
+   "can": 14,
+   "kazanc": 6,
+   "asker": "okcu"
+  },
+  {
+   "m": 56,
+   "tip": "fici",
+   "x": 1.9,
+   "can": 15,
+   "kazanc": 4,
+   "asker": "buyucu"
+  },
+  {
+   "m": 92,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 12
+    },
+    {
+     "arti": 5,
+     "asker": "kalkan"
+    }
+   ]
+  },
+  {
+   "m": 136,
+   "tip": "fici",
+   "x": 2.2,
+   "can": 16,
+   "kazanc": 8,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 36,
+   "dusman": "goblin",
+   "n": 5
+  },
+  {
+   "m": 40,
+   "dusman": "saman",
+   "n": 1,
+   "x": 1.8
+  },
+  {
+   "m": 70,
+   "dusman": "kalkanli",
+   "n": 4,
+   "dizi": "v"
+  },
+  {
+   "m": 75,
+   "dusman": "saman",
+   "n": 1,
+   "x": -2
+  },
+  {
+   "m": 108,
+   "dusman": "orumcek",
+   "n": 4,
+   "dizi": "tek"
+  },
+  {
+   "m": 112,
+   "dusman": "saman",
+   "n": 2
+  },
+  {
+   "m": 152,
+   "dusman": "kalkanli",
+   "n": 6,
+   "dizi": "sira"
+  },
+  {
+   "m": 157,
+   "dusman": "saman",
+   "n": 2
+  },
+  {
+   "m": 176,
+   "dusman": "goblin",
+   "n": 9,
+   "dizi": "yan"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 126,
+   "x": 0,
+   "guc": "ofke"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 104,
+  "sandik": null
+ },
+ "muzik": "orman",
+ "ortam": "orman",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "goblin",
+  "saman",
+  "kalkanli",
+  "orumcek"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "bolum": 1,
+ "dunya": "donmus",
+ "ad": "Son İki Asker",
+ "gorev": "kurtarma",
+ "giris": "Kuzeyden geriye iki asker kaldı. Sürükleyerek ilerle.",
+ "bitis": "Köy kurtuldu. Halk sana katılıyor.",
+ "harita": {
+  "model": "koy",
+  "tohum": 42
+ },
+ "uzunluk": 118,
+ "hiz": 3.6,
+ "zorluk": 1.08,
+ "hasarK": 0.8,
+ "baslangic": {
+  "okcu": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": -1.8,
+   "can": 5,
+   "kazanc": 3,
+   "asker": "okcu"
+  },
+  {
+   "m": 42,
+   "tip": "fici",
+   "x": 1.8,
+   "can": 6,
+   "kazanc": 3,
+   "asker": "okcu"
+  },
+  {
+   "m": 66,
+   "tip": "fici",
+   "x": -0.2,
+   "can": 8,
+   "kazanc": 4,
+   "asker": "okcu"
+  },
+  {
+   "m": 92,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 5
+    },
+    {
+     "arti": 3
+    }
+   ]
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 33,
+   "dusman": "asker",
+   "n": 1,
+   "x": 0
+  },
+  {
+   "m": 56,
+   "dusman": "asker",
+   "n": 2,
+   "x": -1.4
+  },
+  {
+   "m": 80,
+   "dusman": "asker",
+   "n": 2,
+   "x": 1.6
+  },
+  {
+   "m": 108,
+   "dusman": "asker",
+   "n": 3,
+   "x": 0
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 40,
+  "sandik": null
+ },
+ "muzik": "donmus",
+ "ortam": "donmus",
+ "reklam": {
+  "gecis": false,
+  "odullu": false
+ },
+ "dusmanlar": [
+  "asker"
+ ]
+}

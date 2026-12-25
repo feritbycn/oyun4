@@ -1,0 +1,147 @@
+{
+ "bolum": 44,
+ "dunya": "karanlik",
+ "ad": "Kara Şövalyeler",
+ "gorev": "hucum",
+ "giris": "Üçlü hücum geliyor. Boş şeridi bul.",
+ "bitis": "Kara sancak yere düştü.",
+ "harita": {
+  "model": "sehir",
+  "tohum": 1633
+ },
+ "uzunluk": 236,
+ "hiz": 3.6,
+ "zorluk": 23.37,
+ "hasarK": 1.76,
+ "baslangic": {
+  "okcu": 37,
+  "kilic": 13,
+  "kalkan": 10,
+  "suvari": 5
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 2,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 64,
+   "tip": "fici",
+   "x": -2,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "kalkan"
+  },
+  {
+   "m": 100,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 18
+    },
+    {
+     "arti": 8,
+     "asker": "suvari"
+    }
+   ]
+  },
+  {
+   "m": 156,
+   "tip": "fici",
+   "x": 0,
+   "can": 18,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 198,
+   "tip": "fici",
+   "x": 2,
+   "can": 18,
+   "kazanc": 9,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 38,
+   "dusman": "sovalye",
+   "n": 2
+  },
+  {
+   "m": 50,
+   "dusman": "golge",
+   "n": 7,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 82,
+   "dusman": "sovalye",
+   "n": 3,
+   "dizi": "tek"
+  },
+  {
+   "m": 116,
+   "dusman": "hayalet",
+   "n": 7,
+   "dizi": "v"
+  },
+  {
+   "m": 130,
+   "dusman": "sovalye",
+   "n": 3,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 172,
+   "dusman": "sovalye",
+   "n": 3,
+   "dizi": "tek"
+  },
+  {
+   "m": 184,
+   "dusman": "golge",
+   "n": 9,
+   "dizi": "yan"
+  },
+  {
+   "m": 218,
+   "dusman": "sovalye",
+   "n": 6,
+   "dizi": "sira",
+   "en": 3
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 144,
+   "x": 0,
+   "guc": "kalkan"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 212,
+  "sandik": null
+ },
+ "muzik": "karanlik",
+ "ortam": "karanlik",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "sovalye",
+  "golge",
+  "hayalet"
+ ]
+}

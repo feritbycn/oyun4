@@ -1,0 +1,166 @@
+{
+ "bolum": 47,
+ "dunya": "karanlik",
+ "ad": "İmparatorun Ordusu",
+ "gorev": "meydan",
+ "giris": "Beş krallığın bütün düşmanları tek safta.",
+ "bitis": "Büyük ordu dağıldı.",
+ "harita": {
+  "model": "sehir",
+  "tohum": 1744
+ },
+ "uzunluk": 246,
+ "hiz": 3.6,
+ "zorluk": 21.49,
+ "hasarK": 1.82,
+ "baslangic": {
+  "okcu": 40,
+  "kilic": 14,
+  "kalkan": 10,
+  "buyucu": 7,
+  "bombaci": 5
+ },
+ "askerNoktalari": [
+  {
+   "m": 40,
+   "tip": "fici",
+   "x": 0,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 84,
+   "tip": "fici",
+   "x": 2,
+   "can": 17,
+   "kazanc": 9,
+   "asker": "kilic"
+  },
+  {
+   "m": 126,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 19
+    },
+    {
+     "carp": 2,
+     "sinir": 26
+    }
+   ]
+  },
+  {
+   "m": 176,
+   "tip": "fici",
+   "x": -2,
+   "can": 18,
+   "kazanc": 10,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 28,
+   "dusman": "kurt",
+   "n": 8,
+   "dizi": "yan"
+  },
+  {
+   "m": 56,
+   "dusman": "kalkanli",
+   "n": 8,
+   "dizi": "sira"
+  },
+  {
+   "m": 70,
+   "dusman": "goblin",
+   "n": 10,
+   "dizi": "sacik"
+  },
+  {
+   "m": 98,
+   "dusman": "orumcek",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 112,
+   "dusman": "mumya",
+   "n": 7,
+   "dizi": "sira"
+  },
+  {
+   "m": 142,
+   "dusman": "atli",
+   "n": 3,
+   "dizi": "tek"
+  },
+  {
+   "m": 154,
+   "dusman": "akrep",
+   "n": 8,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 190,
+   "dusman": "patlayan",
+   "n": 7,
+   "dizi": "tek"
+  },
+  {
+   "m": 202,
+   "dusman": "ejder",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 218,
+   "dusman": "demir",
+   "n": 3
+  },
+  {
+   "m": 234,
+   "dusman": "golge",
+   "n": 9,
+   "dizi": "sira",
+   "en": 5
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 166,
+   "x": 0,
+   "guc": "kalkan"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 224,
+  "sandik": null
+ },
+ "muzik": "karanlik",
+ "ortam": "karanlik",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "kurt",
+  "kalkanli",
+  "goblin",
+  "orumcek",
+  "mumya",
+  "atli",
+  "akrep",
+  "patlayan",
+  "ejder",
+  "demir",
+  "golge"
+ ]
+}

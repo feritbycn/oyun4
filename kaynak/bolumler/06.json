@@ -1,0 +1,137 @@
+{
+ "bolum": 6,
+ "dunya": "donmus",
+ "ad": "Kalkanlı Birlikler",
+ "gorev": "hat",
+ "giris": "Yeni düşman: önce kalkan kırılır, sonra asker.",
+ "bitis": "Kalkan duvarı çöktü.",
+ "harita": {
+  "model": "vadi",
+  "tohum": 227
+ },
+ "uzunluk": 170,
+ "hiz": 3.6,
+ "zorluk": 3.49,
+ "hasarK": 1,
+ "baslangic": {
+  "okcu": 8,
+  "kilic": 4
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 1.8,
+   "can": 11,
+   "kazanc": 4,
+   "asker": "kalkan"
+  },
+  {
+   "m": 48,
+   "tip": "fici",
+   "x": -2,
+   "can": 11,
+   "kazanc": 5,
+   "asker": "okcu"
+  },
+  {
+   "m": 82,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 8
+    },
+    {
+     "arti": 5,
+     "asker": "kalkan"
+    }
+   ]
+  },
+  {
+   "m": 114,
+   "tip": "fici",
+   "x": 2.2,
+   "can": 13,
+   "kazanc": 6,
+   "asker": "kilic"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 34,
+   "dusman": "kalkanli",
+   "n": 2,
+   "x": 0
+  },
+  {
+   "m": 60,
+   "dusman": "kalkanli",
+   "n": 3,
+   "dizi": "v"
+  },
+  {
+   "m": 68,
+   "dusman": "asker",
+   "n": 3,
+   "x": 1.4
+  },
+  {
+   "m": 98,
+   "dusman": "kalkanli",
+   "n": 4,
+   "dizi": "sira"
+  },
+  {
+   "m": 126,
+   "dusman": "asker",
+   "n": 4,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 142,
+   "dusman": "kalkanli",
+   "n": 5,
+   "dizi": "v"
+  },
+  {
+   "m": 162,
+   "dusman": "kalkanli",
+   "n": 3,
+   "dizi": "tek"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 97.5,
+   "tip": "varil",
+   "x": 0,
+   "can": 3
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 150,
+   "x": 0,
+   "guc": "sifa"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 60,
+  "sandik": null
+ },
+ "muzik": "donmus",
+ "ortam": "donmus",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "kalkanli",
+  "asker"
+ ]
+}

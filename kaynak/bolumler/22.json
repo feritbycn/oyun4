@@ -1,0 +1,146 @@
+{
+ "bolum": 22,
+ "dunya": "col",
+ "ad": "Akrep Vadisi",
+ "gorev": "av",
+ "giris": "Akrepler hızlı, zehirleri yavaş öldürür.",
+ "bitis": "Vadi sessizliğe gömüldü.",
+ "harita": {
+  "model": "vadi",
+  "tohum": 819
+ },
+ "uzunluk": 226,
+ "hiz": 3.6,
+ "zorluk": 12.98,
+ "hasarK": 1.32,
+ "baslangic": {
+  "okcu": 19,
+  "kilic": 8,
+  "kalkan": 3,
+  "sifaci": 3
+ },
+ "askerNoktalari": [
+  {
+   "m": 42,
+   "tip": "fici",
+   "x": 1.9,
+   "can": 15,
+   "kazanc": 7,
+   "asker": "okcu"
+  },
+  {
+   "m": 72,
+   "tip": "fici",
+   "x": -2.1,
+   "can": 15,
+   "kazanc": 4,
+   "asker": "sifaci"
+  },
+  {
+   "m": 112,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 13
+    },
+    {
+     "arti": 5,
+     "asker": "bombaci"
+    }
+   ]
+  },
+  {
+   "m": 154,
+   "tip": "fici",
+   "x": 0,
+   "can": 16,
+   "kazanc": 8,
+   "asker": "kilic"
+  },
+  {
+   "m": 194,
+   "tip": "fici",
+   "x": 2,
+   "can": 16,
+   "kazanc": 7,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 28,
+   "dusman": "akrep",
+   "n": 4,
+   "dizi": "yan",
+   "gen": 5
+  },
+  {
+   "m": 58,
+   "dusman": "akrep",
+   "n": 5,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 88,
+   "dusman": "akrep",
+   "n": 6,
+   "dizi": "sacik"
+  },
+  {
+   "m": 98,
+   "dusman": "iskelet",
+   "n": 5
+  },
+  {
+   "m": 130,
+   "dusman": "akrep",
+   "n": 7,
+   "dizi": "yan"
+  },
+  {
+   "m": 170,
+   "dusman": "akrep",
+   "n": 7,
+   "dizi": "v"
+  },
+  {
+   "m": 184,
+   "dusman": "iskelet",
+   "n": 6,
+   "dizi": "tek"
+  },
+  {
+   "m": 212,
+   "dusman": "akrep",
+   "n": 9,
+   "dizi": "sacik"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 142,
+   "x": 2,
+   "guc": "sifa"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 124,
+  "sandik": null
+ },
+ "muzik": "col",
+ "ortam": "col",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "akrep",
+  "iskelet"
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "bolum": 16,
+ "dunya": "orman",
+ "ad": "Karanlık Bataklık",
+ "gorev": "gecis",
+ "giris": "Koyu çamur adımlarını ağırlaştırır.",
+ "bitis": "Kuru toprağa çıktın.",
+ "harita": {
+  "model": "bataklik",
+  "tohum": 597
+ },
+ "uzunluk": 196,
+ "hiz": 3.6,
+ "zorluk": 6.58,
+ "hasarK": 1.2,
+ "baslangic": {
+  "okcu": 16,
+  "kilic": 6,
+  "kalkan": 3,
+  "buyucu": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 34,
+   "tip": "fici",
+   "x": 2,
+   "can": 14,
+   "kazanc": 4,
+   "asker": "bombaci"
+  },
+  {
+   "m": 80,
+   "tip": "fici",
+   "x": -2.2,
+   "can": 15,
+   "kazanc": 7,
+   "asker": "okcu"
+  },
+  {
+   "m": 124,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 5,
+     "asker": "bombaci"
+    },
+    {
+     "carp": 2,
+     "sinir": 16
+    }
+   ]
+  },
+  {
+   "m": 160,
+   "tip": "fici",
+   "x": 1.8,
+   "can": 16,
+   "kazanc": 7,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [
+  {
+   "m": 24,
+   "gor": "bataklik",
+   "x": -1.8,
+   "r": 1.7,
+   "derin": 6
+  },
+  {
+   "m": 60,
+   "gor": "bataklik",
+   "x": 1.7,
+   "r": 1.8,
+   "derin": 7
+  },
+  {
+   "m": 94,
+   "gor": "bataklik",
+   "x": 0,
+   "r": 1.6,
+   "derin": 6
+  },
+  {
+   "m": 104,
+   "gor": "mantar",
+   "x": 2.4,
+   "r": 1.2,
+   "periyot": 3
+  },
+  {
+   "m": 138,
+   "gor": "bataklik",
+   "x": -2,
+   "r": 1.6,
+   "derin": 8
+  }
+ ],
+ "dalgalar": [
+  {
+   "m": 48,
+   "dusman": "goblin",
+   "n": 5,
+   "dizi": "tek"
+  },
+  {
+   "m": 66,
+   "dusman": "orumcek",
+   "n": 3,
+   "x": 1
+  },
+  {
+   "m": 110,
+   "dusman": "goblin",
+   "n": 7,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 146,
+   "dusman": "kalkanli",
+   "n": 5,
+   "dizi": "sira"
+  },
+  {
+   "m": 180,
+   "dusman": "orumcek",
+   "n": 5,
+   "dizi": "v"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 100,
+  "sandik": null
+ },
+ "muzik": "orman",
+ "ortam": "orman",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "goblin",
+  "orumcek",
+  "kalkanli"
+ ]
+}

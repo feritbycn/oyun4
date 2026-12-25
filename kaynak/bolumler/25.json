@@ -1,0 +1,168 @@
+{
+ "bolum": 25,
+ "dunya": "col",
+ "ad": "Vaha Savunması",
+ "gorev": "savunma",
+ "giris": "Çöldeki tek su bu. Dört dalga dayan.",
+ "bitis": "Su kaynağı güvende.",
+ "harita": {
+  "model": "vaha",
+  "tohum": 930
+ },
+ "uzunluk": 60,
+ "hiz": 3.6,
+ "zorluk": 8.12,
+ "hasarK": 1.38,
+ "baslangic": {
+  "okcu": 24,
+  "kilic": 9,
+  "kalkan": 5,
+  "buyucu": 3,
+  "sifaci": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": -2,
+   "can": 15,
+   "kazanc": 8,
+   "asker": "okcu"
+  },
+  {
+   "m": 26,
+   "tip": "fici",
+   "x": 2,
+   "can": 15,
+   "kazanc": 6,
+   "asker": "bombaci"
+  },
+  {
+   "m": 38,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 12
+    },
+    {
+     "arti": 5,
+     "asker": "suvari"
+    }
+   ]
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [],
+ "yapilar": [],
+ "duraklar": [
+  {
+   "m": 56,
+   "dalgalar": [
+    [
+     {
+      "dusman": "iskelet",
+      "n": 6,
+      "yon": "on",
+      "t": 0
+     },
+     {
+      "dusman": "akrep",
+      "n": 3,
+      "yon": "sol",
+      "t": 4
+     }
+    ],
+    [
+     {
+      "dusman": "akrep",
+      "n": 4,
+      "yon": "sol",
+      "t": 0
+     },
+     {
+      "dusman": "akrep",
+      "n": 4,
+      "yon": "sag",
+      "t": 3
+     },
+     {
+      "dusman": "iskelet",
+      "n": 5,
+      "yon": "on",
+      "t": 6
+     }
+    ],
+    [
+     {
+      "dusman": "mumya",
+      "n": 5,
+      "yon": "on",
+      "t": 0
+     },
+     {
+      "dusman": "iskelet",
+      "n": 5,
+      "yon": "sag",
+      "t": 4
+     },
+     {
+      "dusman": "akrep",
+      "n": 4,
+      "yon": "sol",
+      "t": 8
+     }
+    ],
+    [
+     {
+      "dusman": "iskelet",
+      "n": 7,
+      "yon": "on",
+      "t": 0
+     },
+     {
+      "dusman": "mumya",
+      "n": 4,
+      "yon": "solon",
+      "t": 4
+     },
+     {
+      "dusman": "akrep",
+      "n": 5,
+      "yon": "sag",
+      "t": 8
+     },
+     {
+      "dusman": "atli",
+      "n": 2,
+      "yon": "on",
+      "t": 11
+     }
+    ]
+   ],
+   "koru": {
+    "ad": "Vaha",
+    "can": 200
+   }
+  }
+ ],
+ "gucler": [],
+ "boss": null,
+ "kazanma": "Bütün dalgalar püskürtülür",
+ "kaybetme": "Ordu tükenir veya korunan yer düşer",
+ "odul": {
+  "altin": 136,
+  "sandik": null
+ },
+ "muzik": "col",
+ "ortam": "col",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "iskelet",
+  "akrep",
+  "mumya",
+  "atli"
+ ]
+}

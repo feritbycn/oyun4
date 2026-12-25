@@ -1,0 +1,86 @@
+{
+ "bolum": 40,
+ "dunya": "ates",
+ "ad": "Lav Ejderhası",
+ "gorev": "boss",
+ "giris": "Krater aydınlanıyor. Kanat sesleri geliyor.",
+ "bitis": "Ejderha lava gömüldü. Ateş Dağları özgür.",
+ "harita": {
+  "model": "arena",
+  "tohum": 1485
+ },
+ "uzunluk": 78,
+ "hiz": 3.6,
+ "zorluk": 7.53,
+ "hasarK": 0.3,
+ "baslangic": {
+  "okcu": 42,
+  "kilic": 8,
+  "kalkan": 9,
+  "buyucu": 6,
+  "sifaci": 5
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 2,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 48,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 18
+    },
+    {
+     "arti": 8,
+     "asker": "buyucu"
+    }
+   ]
+  },
+  {
+   "m": 62,
+   "tip": "fici",
+   "x": -1.8,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 32,
+   "dusman": "ejder",
+   "n": 5,
+   "dizi": "v"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [],
+ "boss": {
+  "id": "lavejder",
+  "sure": 60,
+  "beklenen": 193
+ },
+ "kazanma": "Boss yenilir",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 590,
+  "sandik": "efsanevi"
+ },
+ "muzik": "boss",
+ "ortam": "ates",
+ "reklam": {
+  "gecis": false,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "ejder"
+ ]
+}

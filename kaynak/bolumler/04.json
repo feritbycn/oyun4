@@ -1,0 +1,106 @@
+{
+ "bolum": 4,
+ "dunya": "donmus",
+ "ad": "Kurt Sürüsü",
+ "gorev": "av",
+ "giris": "Uluma sesleri yaklaşıyor. Yanlara dikkat et.",
+ "bitis": "Sürü dağıldı, geçit güvende.",
+ "harita": {
+  "model": "orman",
+  "tohum": 153
+ },
+ "uzunluk": 128,
+ "hiz": 3.6,
+ "zorluk": 1.32,
+ "hasarK": 0.8,
+ "baslangic": {
+  "okcu": 6,
+  "kilic": 1
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 0,
+   "can": 8,
+   "kazanc": 4,
+   "asker": "okcu"
+  },
+  {
+   "m": 48,
+   "tip": "fici",
+   "x": 2.3,
+   "can": 9,
+   "kazanc": 4,
+   "asker": "okcu"
+  },
+  {
+   "m": 88,
+   "tip": "fici",
+   "x": -2,
+   "can": 10,
+   "kazanc": 5,
+   "asker": "kilic"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 36,
+   "dusman": "kurt",
+   "n": 2,
+   "dizi": "yan"
+  },
+  {
+   "m": 60,
+   "dusman": "kurt",
+   "n": 3,
+   "dizi": "yan"
+  },
+  {
+   "m": 80,
+   "dusman": "asker",
+   "n": 3,
+   "dizi": "v"
+  },
+  {
+   "m": 100,
+   "dusman": "kurt",
+   "n": 4,
+   "dizi": "yan",
+   "gen": 6
+  },
+  {
+   "m": 118,
+   "dusman": "kurt",
+   "n": 3,
+   "dizi": "zikzak"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 68,
+   "x": -2,
+   "guc": "ofke"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 52,
+  "sandik": null
+ },
+ "muzik": "donmus",
+ "ortam": "donmus",
+ "reklam": {
+  "gecis": false,
+  "odullu": false
+ },
+ "dusmanlar": [
+  "kurt",
+  "asker"
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "bolum": 49,
+ "dunya": "karanlik",
+ "ad": "Tahtın Muhafızları",
+ "gorev": "duello",
+ "giris": "Üç seçkin komutan sırayla çıkıyor.",
+ "bitis": "Tahtın önü açıldı.",
+ "harita": {
+  "model": "tapinak",
+  "tohum": 1818
+ },
+ "uzunluk": 96,
+ "hiz": 3.6,
+ "zorluk": 12.81,
+ "hasarK": 1.86,
+ "baslangic": {
+  "okcu": 44,
+  "kilic": 15,
+  "kalkan": 12,
+  "buyucu": 8,
+  "sifaci": 6
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 0,
+   "can": 18,
+   "kazanc": 11,
+   "asker": "okcu"
+  },
+  {
+   "m": 50,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 20
+    },
+    {
+     "arti": 9,
+     "asker": "bombaci"
+    }
+   ]
+  },
+  {
+   "m": 64,
+   "tip": "fici",
+   "x": -2,
+   "can": 18,
+   "kazanc": 10,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 34,
+   "dusman": "golge",
+   "n": 8,
+   "dizi": "v"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [
+  {
+   "m": 90,
+   "dalgalar": [
+    [
+     {
+      "dusman": "komutan1",
+      "n": 1,
+      "yon": "on",
+      "t": 0
+     },
+     {
+      "dusman": "golge",
+      "n": 4,
+      "yon": "on",
+      "t": 5
+     }
+    ],
+    [
+     {
+      "dusman": "komutan2",
+      "n": 1,
+      "yon": "on",
+      "t": 0
+     },
+     {
+      "dusman": "sovalye",
+      "n": 2,
+      "yon": "on",
+      "t": 6
+     }
+    ],
+    [
+     {
+      "dusman": "komutan3",
+      "n": 1,
+      "yon": "on",
+      "t": 0
+     },
+     {
+      "dusman": "hayalet",
+      "n": 6,
+      "yon": "on",
+      "t": 4
+     },
+     {
+      "dusman": "golge",
+      "n": 5,
+      "yon": "on",
+      "t": 10
+     }
+    ]
+   ]
+  }
+ ],
+ "gucler": [
+  {
+   "m": 76,
+   "x": 0,
+   "guc": "enerji"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Üç komutan yenilir",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 232,
+  "sandik": null
+ },
+ "muzik": "karanlik",
+ "ortam": "karanlik",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "golge",
+  "komutan1",
+  "komutan2",
+  "sovalye",
+  "komutan3",
+  "hayalet"
+ ]
+}

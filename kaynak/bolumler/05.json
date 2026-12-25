@@ -1,0 +1,125 @@
+{
+ "bolum": 5,
+ "dunya": "donmus",
+ "ad": "Köyü Savun",
+ "gorev": "savunma",
+ "giris": "Üç yönden geliyorlar. Köy sana güveniyor.",
+ "bitis": "Köy ayakta kaldı. Halk sana bir sandık verdi.",
+ "harita": {
+  "model": "koy",
+  "tohum": 190
+ },
+ "uzunluk": 46,
+ "hiz": 3.6,
+ "zorluk": 1.4,
+ "hasarK": 0.8,
+ "baslangic": {
+  "okcu": 8,
+  "kilic": 3
+ },
+ "askerNoktalari": [
+  {
+   "m": 22,
+   "tip": "fici",
+   "x": -1.9,
+   "can": 9,
+   "kazanc": 4,
+   "asker": "okcu"
+  },
+  {
+   "m": 27,
+   "tip": "fici",
+   "x": 1.9,
+   "can": 9,
+   "kazanc": 4,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [],
+ "yapilar": [],
+ "duraklar": [
+  {
+   "m": 42,
+   "dalgalar": [
+    [
+     {
+      "dusman": "asker",
+      "n": 3,
+      "yon": "on",
+      "t": 0
+     },
+     {
+      "dusman": "asker",
+      "n": 1,
+      "yon": "sol",
+      "t": 3
+     }
+    ],
+    [
+     {
+      "dusman": "kurt",
+      "n": 2,
+      "yon": "sol",
+      "t": 0
+     },
+     {
+      "dusman": "kurt",
+      "n": 2,
+      "yon": "sag",
+      "t": 2.5
+     },
+     {
+      "dusman": "asker",
+      "n": 2,
+      "yon": "on",
+      "t": 4
+     }
+    ],
+    [
+     {
+      "dusman": "asker",
+      "n": 3,
+      "yon": "on",
+      "t": 0
+     },
+     {
+      "dusman": "asker",
+      "n": 2,
+      "yon": "sol",
+      "t": 2.5
+     },
+     {
+      "dusman": "asker",
+      "n": 2,
+      "yon": "sag",
+      "t": 5
+     }
+    ]
+   ],
+   "koru": {
+    "ad": "Köy",
+    "can": 90
+   }
+  }
+ ],
+ "gucler": [],
+ "boss": null,
+ "sandik": "ozel",
+ "kazanma": "Bütün dalgalar püskürtülür",
+ "kaybetme": "Ordu tükenir veya korunan yer düşer",
+ "odul": {
+  "altin": 56,
+  "sandik": "ozel"
+ },
+ "muzik": "donmus",
+ "ortam": "donmus",
+ "reklam": {
+  "gecis": false,
+  "odullu": false
+ },
+ "dusmanlar": [
+  "asker",
+  "kurt"
+ ]
+}

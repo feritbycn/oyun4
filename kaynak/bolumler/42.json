@@ -1,0 +1,140 @@
+{
+ "bolum": 42,
+ "dunya": "karanlik",
+ "ad": "Hayalet Ordusu",
+ "gorev": "av",
+ "giris": "Bir var, bir yoklar. Göründükleri an vur.",
+ "bitis": "Hayaletler huzura erdi.",
+ "harita": {
+  "model": "mezar",
+  "tohum": 1559
+ },
+ "uzunluk": 236,
+ "hiz": 3.6,
+ "zorluk": 26.42,
+ "hasarK": 1.72,
+ "baslangic": {
+  "okcu": 35,
+  "kilic": 12,
+  "kalkan": 8,
+  "buyucu": 6
+ },
+ "askerNoktalari": [
+  {
+   "m": 44,
+   "tip": "fici",
+   "x": 1.9,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 76,
+   "tip": "kafes",
+   "x": -2,
+   "can": 18,
+   "kazanc": 9,
+   "asker": "okcu"
+  },
+  {
+   "m": 108,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 18
+    },
+    {
+     "carp": 2,
+     "sinir": 24
+    }
+   ]
+  },
+  {
+   "m": 160,
+   "tip": "fici",
+   "x": 0,
+   "can": 18,
+   "kazanc": 8,
+   "asker": "buyucu"
+  },
+  {
+   "m": 192,
+   "tip": "kafes",
+   "x": 2,
+   "can": 18,
+   "kazanc": 9,
+   "asker": "kilic"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 28,
+   "dusman": "hayalet",
+   "n": 5,
+   "dizi": "sira"
+  },
+  {
+   "m": 60,
+   "dusman": "hayalet",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 92,
+   "dusman": "hayalet",
+   "n": 7,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 124,
+   "dusman": "golge",
+   "n": 8,
+   "dizi": "yan"
+  },
+  {
+   "m": 136,
+   "dusman": "hayalet",
+   "n": 7,
+   "dizi": "tek"
+  },
+  {
+   "m": 176,
+   "dusman": "hayalet",
+   "n": 9,
+   "dizi": "sacik"
+  },
+  {
+   "m": 216,
+   "dusman": "hayalet",
+   "n": 10,
+   "dizi": "v"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 148,
+   "x": 0,
+   "guc": "ofke"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 204,
+  "sandik": null
+ },
+ "muzik": "karanlik",
+ "ortam": "karanlik",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "hayalet",
+  "golge"
+ ]
+}

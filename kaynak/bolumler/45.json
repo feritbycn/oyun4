@@ -1,0 +1,184 @@
+{
+ "bolum": 45,
+ "dunya": "karanlik",
+ "ad": "Son Savunma",
+ "gorev": "savunma",
+ "giris": "Aldığın kaleyi geri istiyorlar. Beş dalga dayan.",
+ "bitis": "Kale hâlâ senin.",
+ "harita": {
+  "model": "kale",
+  "tohum": 1670
+ },
+ "uzunluk": 60,
+ "hiz": 3.6,
+ "zorluk": 6.34,
+ "hasarK": 1.78,
+ "baslangic": {
+  "okcu": 42,
+  "kilic": 14,
+  "kalkan": 10,
+  "buyucu": 7,
+  "sifaci": 5
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 0,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 34,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 18
+    },
+    {
+     "arti": 8,
+     "asker": "bombaci"
+    }
+   ]
+  },
+  {
+   "m": 46,
+   "tip": "fici",
+   "x": -2,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [],
+ "yapilar": [],
+ "duraklar": [
+  {
+   "m": 56,
+   "dalgalar": [
+    [
+     {
+      "dusman": "golge",
+      "n": 10,
+      "yon": "on",
+      "t": 0
+     },
+     {
+      "dusman": "golge",
+      "n": 7,
+      "yon": "sol",
+      "t": 2
+     }
+    ],
+    [
+     {
+      "dusman": "hayalet",
+      "n": 9,
+      "yon": "solon",
+      "t": 0
+     },
+     {
+      "dusman": "hayalet",
+      "n": 9,
+      "yon": "sagon",
+      "t": 2
+     }
+    ],
+    [
+     {
+      "dusman": "golge",
+      "n": 5,
+      "yon": "sol",
+      "t": 0
+     },
+     {
+      "dusman": "golge",
+      "n": 5,
+      "yon": "sag",
+      "t": 3
+     },
+     {
+      "dusman": "demir",
+      "n": 1,
+      "yon": "on",
+      "t": 5
+     }
+    ],
+    [
+     {
+      "dusman": "sovalye",
+      "n": 2,
+      "yon": "on",
+      "t": 0
+     },
+     {
+      "dusman": "iskelet",
+      "n": 9,
+      "yon": "on",
+      "t": 2
+     },
+     {
+      "dusman": "patlayan",
+      "n": 4,
+      "yon": "sag",
+      "t": 6
+     }
+    ],
+    [
+     {
+      "dusman": "demir",
+      "n": 2,
+      "yon": "on",
+      "t": 0
+     },
+     {
+      "dusman": "golge",
+      "n": 9,
+      "yon": "sol",
+      "t": 2
+     },
+     {
+      "dusman": "hayalet",
+      "n": 9,
+      "yon": "sag",
+      "t": 4
+     },
+     {
+      "dusman": "sovalye",
+      "n": 3,
+      "yon": "on",
+      "t": 5
+     }
+    ]
+   ],
+   "koru": {
+    "ad": "Kale",
+    "can": 260
+   }
+  }
+ ],
+ "gucler": [],
+ "boss": null,
+ "kazanma": "Bütün dalgalar püskürtülür",
+ "kaybetme": "Ordu tükenir veya korunan yer düşer",
+ "odul": {
+  "altin": 216,
+  "sandik": null
+ },
+ "muzik": "karanlik",
+ "ortam": "karanlik",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "golge",
+  "hayalet",
+  "demir",
+  "sovalye",
+  "iskelet",
+  "patlayan"
+ ]
+}

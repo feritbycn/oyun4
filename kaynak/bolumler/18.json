@@ -1,0 +1,186 @@
+{
+ "bolum": 18,
+ "dunya": "orman",
+ "ad": "İki Yol",
+ "gorev": "secim",
+ "giris": "Solda esir askerler, sağda kadim güçler var.",
+ "bitis": "Yollar yeniden birleşti.",
+ "harita": {
+  "model": "yol",
+  "tohum": 671
+ },
+ "uzunluk": 200,
+ "hiz": 3.6,
+ "zorluk": 10.7,
+ "hasarK": 1.24,
+ "baslangic": {
+  "okcu": 18,
+  "kilic": 7,
+  "kalkan": 3,
+  "sifaci": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 38,
+   "tip": "fici",
+   "x": 0,
+   "can": 14,
+   "kazanc": 6,
+   "asker": "okcu"
+  },
+  {
+   "m": 56,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "ad": "Asker",
+     "arti": 2,
+     "yol": [
+      {
+       "m": 22,
+       "tip": "kafes",
+       "x": -2,
+       "can": 15,
+       "kazanc": 8,
+       "asker": "okcu",
+       "tur": "nokta"
+      },
+      {
+       "m": 36,
+       "dusman": "kalkanli",
+       "n": 5,
+       "tur": "dalga"
+      },
+      {
+       "m": 50,
+       "tip": "kafes",
+       "x": 2,
+       "can": 16,
+       "kazanc": 8,
+       "asker": "kilic",
+       "tur": "nokta"
+      },
+      {
+       "m": 64,
+       "dusman": "goblin",
+       "n": 9,
+       "dizi": "zikzak",
+       "tur": "dalga"
+      },
+      {
+       "m": 78,
+       "tip": "kafes",
+       "x": 0,
+       "can": 17,
+       "kazanc": 7,
+       "asker": "suvari",
+       "tur": "nokta"
+      }
+     ]
+    },
+    {
+     "ad": "Güç",
+     "guc": "enerji",
+     "yol": [
+      {
+       "m": 20,
+       "x": 0,
+       "guc": "ofke",
+       "tur": "guc"
+      },
+      {
+       "m": 32,
+       "dusman": "orumcek",
+       "n": 4,
+       "tur": "dalga"
+      },
+      {
+       "m": 46,
+       "tip": "kapilar",
+       "secenek": [
+        {
+         "arti": 5,
+         "asker": "bombaci"
+        },
+        {
+         "arti": 5,
+         "asker": "buyucu"
+        }
+       ],
+       "tur": "nokta"
+      },
+      {
+       "m": 56,
+       "x": 2,
+       "guc": "kalkan",
+       "tur": "guc"
+      },
+      {
+       "m": 66,
+       "dusman": "goblin",
+       "n": 7,
+       "dizi": "yan",
+       "tur": "dalga"
+      },
+      {
+       "m": 78,
+       "x": -2,
+       "guc": "ofke",
+       "tur": "guc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "m": 164,
+   "tip": "fici",
+   "x": 1.8,
+   "can": 15,
+   "kazanc": 7,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 26,
+   "dusman": "goblin",
+   "n": 5,
+   "dizi": "v"
+  },
+  {
+   "m": 152,
+   "dusman": "kalkanli",
+   "n": 5,
+   "dizi": "v"
+  },
+  {
+   "m": 184,
+   "dusman": "goblin",
+   "n": 10,
+   "dizi": "sira",
+   "en": 5
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 108,
+  "sandik": null
+ },
+ "muzik": "orman",
+ "ortam": "orman",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "goblin",
+  "kalkanli"
+ ]
+}

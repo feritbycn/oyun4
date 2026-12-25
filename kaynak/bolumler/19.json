@@ -1,0 +1,146 @@
+{
+ "bolum": 19,
+ "dunya": "orman",
+ "ad": "Lanetli Tapınak",
+ "gorev": "kristal",
+ "giris": "Kristaller düşman doğuruyor. Hepsini kır.",
+ "bitis": "Tapınağın laneti kalktı.",
+ "harita": {
+  "model": "tapinak",
+  "tohum": 708
+ },
+ "uzunluk": 168,
+ "hiz": 3.6,
+ "zorluk": 9.48,
+ "hasarK": 1.26,
+ "baslangic": {
+  "okcu": 19,
+  "kilic": 8,
+  "kalkan": 3,
+  "buyucu": 2,
+  "sifaci": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 18,
+   "tip": "fici",
+   "x": 2,
+   "can": 15,
+   "kazanc": 7,
+   "asker": "okcu"
+  },
+  {
+   "m": 70,
+   "tip": "fici",
+   "x": 0,
+   "can": 15,
+   "kazanc": 5,
+   "asker": "buyucu"
+  },
+  {
+   "m": 114,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 12
+    },
+    {
+     "carp": 2,
+     "sinir": 18
+    }
+   ]
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 58,
+   "dusman": "goblin",
+   "n": 6,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 126,
+   "dusman": "saman",
+   "n": 1
+  },
+  {
+   "m": 124,
+   "dusman": "kalkanli",
+   "n": 5
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 44,
+   "tip": "kristal",
+   "x": -2.4,
+   "can": 34,
+   "dur": 11,
+   "uret": {
+    "tip": "fidan",
+    "ara": 2.4
+   }
+  },
+  {
+   "m": 94,
+   "tip": "kristal",
+   "x": -2.6,
+   "can": 32,
+   "dur": 11,
+   "uret": {
+    "tip": "fidan",
+    "ara": 2.8
+   }
+  },
+  {
+   "m": 95,
+   "tip": "kristal",
+   "x": 2.6,
+   "can": 32,
+   "dur": 12,
+   "uret": {
+    "tip": "goblin",
+    "ara": 2.8,
+    "ilk": 2.5
+   }
+  },
+  {
+   "m": 154,
+   "tip": "kristal",
+   "x": 0,
+   "can": 60,
+   "dur": 12,
+   "uret": {
+    "tipler": [
+     "fidan",
+     "goblin",
+     "orumcek"
+    ],
+    "ara": 1.9
+   }
+  }
+ ],
+ "duraklar": [],
+ "gucler": [],
+ "boss": null,
+ "kazanma": "Bütün kristaller kırılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 112,
+  "sandik": null
+ },
+ "muzik": "orman",
+ "ortam": "orman",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "goblin",
+  "saman",
+  "kalkanli",
+  "fidan",
+  "orumcek"
+ ]
+}

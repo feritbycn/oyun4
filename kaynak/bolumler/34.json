@@ -1,0 +1,145 @@
+{
+ "bolum": 34,
+ "dunya": "ates",
+ "ad": "Demir Muhafızlar",
+ "gorev": "elit",
+ "giris": "Demir kalın, adımları ağır. Zaman kazan.",
+ "bitis": "Demir muhafızlar çöktü.",
+ "harita": {
+  "model": "kale",
+  "tohum": 1263
+ },
+ "uzunluk": 226,
+ "hiz": 3.6,
+ "zorluk": 17.35,
+ "hasarK": 1.56,
+ "baslangic": {
+  "okcu": 30,
+  "kilic": 10,
+  "kalkan": 7,
+  "buyucu": 4,
+  "bombaci": 3
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": -1.8,
+   "can": 16,
+   "kazanc": 9,
+   "asker": "okcu"
+  },
+  {
+   "m": 54,
+   "tip": "fici",
+   "x": 2,
+   "can": 16,
+   "kazanc": 8,
+   "asker": "kilic"
+  },
+  {
+   "m": 104,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 16
+    },
+    {
+     "arti": 7,
+     "asker": "bombaci"
+    }
+   ]
+  },
+  {
+   "m": 136,
+   "tip": "fici",
+   "x": 0,
+   "can": 17,
+   "kazanc": 9,
+   "asker": "okcu"
+  },
+  {
+   "m": 190,
+   "tip": "fici",
+   "x": 2,
+   "can": 18,
+   "kazanc": 9,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 40,
+   "dusman": "demir",
+   "n": 1
+  },
+  {
+   "m": 70,
+   "dusman": "ates",
+   "n": 7,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 86,
+   "dusman": "demir",
+   "n": 2
+  },
+  {
+   "m": 120,
+   "dusman": "demir",
+   "n": 2
+  },
+  {
+   "m": 150,
+   "dusman": "patlayan",
+   "n": 6,
+   "dizi": "tek"
+  },
+  {
+   "m": 176,
+   "dusman": "demir",
+   "n": 3,
+   "dizi": "v"
+  },
+  {
+   "m": 212,
+   "dusman": "demir",
+   "n": 3
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 119,
+   "tip": "varil",
+   "x": 0,
+   "can": 3
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 162,
+   "x": -2,
+   "guc": "ofke"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 172,
+  "sandik": null
+ },
+ "muzik": "ates",
+ "ortam": "ates",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "demir",
+  "ates",
+  "patlayan"
+ ]
+}

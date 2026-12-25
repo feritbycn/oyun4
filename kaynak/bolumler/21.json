@@ -1,0 +1,154 @@
+{
+ "bolum": 21,
+ "dunya": "col",
+ "ad": "Kumların Altında",
+ "gorev": "pusu",
+ "giris": "Kum kımıldıyor. Altında ne var?",
+ "bitis": "Kemikler yeniden kuma karıştı.",
+ "harita": {
+  "model": "yol",
+  "tohum": 782
+ },
+ "uzunluk": 222,
+ "hiz": 3.6,
+ "zorluk": 13.4,
+ "hasarK": 1.3,
+ "baslangic": {
+  "okcu": 18,
+  "kilic": 8,
+  "kalkan": 4,
+  "buyucu": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": -1.9,
+   "can": 14,
+   "kazanc": 7,
+   "asker": "okcu"
+  },
+  {
+   "m": 62,
+   "tip": "fici",
+   "x": 2,
+   "can": 15,
+   "kazanc": 6,
+   "asker": "kilic"
+  },
+  {
+   "m": 114,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 12
+    },
+    {
+     "arti": 5,
+     "asker": "sifaci"
+    }
+   ]
+  },
+  {
+   "m": 144,
+   "tip": "fici",
+   "x": 0,
+   "can": 16,
+   "kazanc": 8,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 34,
+   "dusman": "iskelet",
+   "n": 5,
+   "dizi": "sira"
+  },
+  {
+   "m": 48,
+   "dusman": "iskelet",
+   "n": 5,
+   "dizi": "sacik"
+  },
+  {
+   "m": 76,
+   "dusman": "iskelet",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 98,
+   "dusman": "iskelet",
+   "n": 7,
+   "dizi": "yan",
+   "gen": 3
+  },
+  {
+   "m": 128,
+   "dusman": "iskelet",
+   "n": 8,
+   "dizi": "sacik"
+  },
+  {
+   "m": 157,
+   "dusman": "iskelet",
+   "n": 8,
+   "dizi": "sira",
+   "en": 5
+  },
+  {
+   "m": 186,
+   "dusman": "iskelet",
+   "n": 7,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 206,
+   "dusman": "iskelet",
+   "n": 9,
+   "dizi": "v"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 156,
+   "tip": "varil",
+   "x": 0,
+   "can": 3
+  },
+  {
+   "m": 172,
+   "tip": "sandik",
+   "x": 0,
+   "can": 9,
+   "altin": 40,
+   "gez": 1.1
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 88,
+   "x": 0,
+   "guc": "enerji"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 120,
+  "sandik": null
+ },
+ "muzik": "col",
+ "ortam": "col",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "iskelet"
+ ]
+}

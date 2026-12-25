@@ -1,0 +1,177 @@
+{
+ "bolum": 46,
+ "dunya": "karanlik",
+ "ad": "Karanlık Geçit",
+ "gorev": "portal",
+ "giris": "Portallar yer değiştiriyor. Kapat onları.",
+ "bitis": "Geçit mühürlendi.",
+ "harita": {
+  "model": "vadi",
+  "tohum": 1707
+ },
+ "uzunluk": 214,
+ "hiz": 3.6,
+ "zorluk": 6.46,
+ "hasarK": 1.8,
+ "baslangic": {
+  "okcu": 38,
+  "kilic": 13,
+  "kalkan": 10,
+  "buyucu": 6,
+  "sifaci": 4
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": -1.8,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 62,
+   "tip": "fici",
+   "x": 2,
+   "can": 17,
+   "kazanc": 8,
+   "asker": "bombaci"
+  },
+  {
+   "m": 126,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 19
+    },
+    {
+     "arti": 9,
+     "asker": "buyucu"
+    }
+   ]
+  },
+  {
+   "m": 148,
+   "tip": "fici",
+   "x": 0,
+   "can": 18,
+   "kazanc": 10,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 78,
+   "dusman": "sovalye",
+   "n": 2
+  },
+  {
+   "m": 164,
+   "dusman": "golge",
+   "n": 9,
+   "dizi": "v"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 46,
+   "tip": "portal",
+   "x": 0,
+   "can": 95,
+   "dur": 11,
+   "gez": 0.9,
+   "gezGen": 2.3,
+   "uret": {
+    "tipler": [
+     "golge",
+     "goblin"
+    ],
+    "ara": 2
+   }
+  },
+  {
+   "m": 104,
+   "tip": "portal",
+   "x": -1.4,
+   "can": 90,
+   "dur": 11,
+   "gez": 1.1,
+   "gezGen": 1.5,
+   "uret": {
+    "tipler": [
+     "iskelet",
+     "ates"
+    ],
+    "ara": 2.4
+   }
+  },
+  {
+   "m": 106,
+   "tip": "portal",
+   "x": 1.4,
+   "can": 90,
+   "dur": 13,
+   "gez": 1.1,
+   "gezGen": 1.5,
+   "uret": {
+    "tipler": [
+     "hayalet",
+     "akrep"
+    ],
+    "ara": 2.4,
+    "ilk": 2.4
+   }
+  },
+  {
+   "m": 196,
+   "tip": "portal",
+   "x": 0,
+   "can": 150,
+   "dur": 12,
+   "gez": 1.4,
+   "gezGen": 2.5,
+   "uret": {
+    "tipler": [
+     "golge",
+     "patlayan",
+     "orumcek",
+     "ates"
+    ],
+    "ara": 1.6
+   }
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 138,
+   "x": 0,
+   "guc": "sifa"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Bütün portallar kapatılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 220,
+  "sandik": null
+ },
+ "muzik": "karanlik",
+ "ortam": "karanlik",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "sovalye",
+  "golge",
+  "goblin",
+  "iskelet",
+  "ates",
+  "hayalet",
+  "akrep",
+  "patlayan",
+  "orumcek"
+ ]
+}

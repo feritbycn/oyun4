@@ -1,0 +1,154 @@
+{
+ "bolum": 33,
+ "dunya": "ates",
+ "ad": "Patlayıcı Birlikler",
+ "gorev": "menzil",
+ "giris": "Fitilleri yanıyor. Yaklaştırmadan vur.",
+ "bitis": "Son fitil de söndü.",
+ "harita": {
+  "model": "vadi",
+  "tohum": 1226
+ },
+ "uzunluk": 230,
+ "hiz": 3.6,
+ "zorluk": 19.25,
+ "hasarK": 1.54,
+ "baslangic": {
+  "okcu": 29,
+  "kilic": 8,
+  "kalkan": 6,
+  "buyucu": 4
+ },
+ "askerNoktalari": [
+  {
+   "m": 44,
+   "tip": "fici",
+   "x": 2,
+   "can": 16,
+   "kazanc": 9,
+   "asker": "okcu"
+  },
+  {
+   "m": 84,
+   "tip": "fici",
+   "x": -2,
+   "can": 16,
+   "kazanc": 6,
+   "asker": "bombaci"
+  },
+  {
+   "m": 114,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 15
+    },
+    {
+     "arti": 7,
+     "asker": "suvari"
+    }
+   ]
+  },
+  {
+   "m": 158,
+   "tip": "fici",
+   "x": 0,
+   "can": 17,
+   "kazanc": 9,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 30,
+   "dusman": "patlayan",
+   "n": 3,
+   "dizi": "tek"
+  },
+  {
+   "m": 60,
+   "dusman": "patlayan",
+   "n": 5,
+   "dizi": "v"
+  },
+  {
+   "m": 70,
+   "dusman": "ates",
+   "n": 6,
+   "dizi": "yan"
+  },
+  {
+   "m": 100,
+   "dusman": "patlayan",
+   "n": 6,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 130,
+   "dusman": "kalkanli",
+   "n": 6,
+   "dizi": "sira"
+  },
+  {
+   "m": 134,
+   "dusman": "patlayan",
+   "n": 4,
+   "dizi": "sira"
+  },
+  {
+   "m": 174,
+   "dusman": "patlayan",
+   "n": 8,
+   "dizi": "sacik"
+  },
+  {
+   "m": 200,
+   "dusman": "ates",
+   "n": 8,
+   "dizi": "v"
+  },
+  {
+   "m": 216,
+   "dusman": "patlayan",
+   "n": 7,
+   "dizi": "tek"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 188,
+   "tip": "sandik",
+   "x": 0,
+   "can": 9,
+   "altin": 40,
+   "gez": 1.1
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 146,
+   "x": 0,
+   "guc": "ofke"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 168,
+  "sandik": null
+ },
+ "muzik": "ates",
+ "ortam": "ates",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "patlayan",
+  "ates",
+  "kalkanli"
+ ]
+}

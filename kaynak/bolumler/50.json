@@ -1,0 +1,93 @@
+{
+ "bolum": 50,
+ "dunya": "karanlik",
+ "ad": "Ölümsüz İmparator",
+ "gorev": "boss",
+ "giris": "Beş krallığın kaderi bu salonda belirlenecek.",
+ "bitis": "Karanlık taç kırıldı. Beş krallık özgür.",
+ "harita": {
+  "model": "arena",
+  "tohum": 1855
+ },
+ "uzunluk": 84,
+ "hiz": 3.6,
+ "zorluk": 10.25,
+ "hasarK": 0.5,
+ "baslangic": {
+  "okcu": 50,
+  "kilic": 14,
+  "kalkan": 13,
+  "buyucu": 9,
+  "sifaci": 7,
+  "bombaci": 5
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 2,
+   "can": 18,
+   "kazanc": 11,
+   "asker": "okcu"
+  },
+  {
+   "m": 48,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 22
+    },
+    {
+     "arti": 10,
+     "asker": "buyucu"
+    }
+   ]
+  },
+  {
+   "m": 64,
+   "tip": "fici",
+   "x": -2,
+   "can": 18,
+   "kazanc": 11,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 32,
+   "dusman": "golge",
+   "n": 8,
+   "dizi": "v"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 74,
+   "x": 0,
+   "guc": "enerji"
+  }
+ ],
+ "boss": {
+  "id": "imparator",
+  "sure": 70,
+  "beklenen": 253
+ },
+ "kazanma": "Boss yenilir",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 690,
+  "sandik": "efsanevi"
+ },
+ "muzik": "boss",
+ "ortam": "karanlik",
+ "reklam": {
+  "gecis": false,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "golge"
+ ]
+}

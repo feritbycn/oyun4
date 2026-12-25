@@ -1,0 +1,158 @@
+{
+ "bolum": 12,
+ "dunya": "orman",
+ "ad": "Zehirli Patika",
+ "gorev": "gecis",
+ "giris": "Mantarlar şişince uzak dur.",
+ "bitis": "Zehir geride kaldı.",
+ "harita": {
+  "model": "mantar",
+  "tohum": 449
+ },
+ "uzunluk": 190,
+ "hiz": 3.6,
+ "zorluk": 2.38,
+ "hasarK": 1.12,
+ "baslangic": {
+  "okcu": 13,
+  "kilic": 4,
+  "sifaci": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 32,
+   "tip": "fici",
+   "x": -2,
+   "can": 13,
+   "kazanc": 5,
+   "asker": "okcu"
+  },
+  {
+   "m": 80,
+   "tip": "fici",
+   "x": 2.2,
+   "can": 14,
+   "kazanc": 5,
+   "asker": "sifaci"
+  },
+  {
+   "m": 106,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "carp": 2,
+     "sinir": 14
+    },
+    {
+     "arti": 9
+    }
+   ]
+  },
+  {
+   "m": 148,
+   "tip": "fici",
+   "x": 0,
+   "can": 15,
+   "kazanc": 7,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [
+  {
+   "m": 24,
+   "gor": "mantar",
+   "x": -2,
+   "r": 1.4,
+   "periyot": 3.2
+  },
+  {
+   "m": 44,
+   "gor": "mantar",
+   "x": 1.6,
+   "r": 1.5,
+   "periyot": 3.2
+  },
+  {
+   "m": 66,
+   "gor": "mantar",
+   "x": 0,
+   "r": 1.4,
+   "periyot": 2.8
+  },
+  {
+   "m": 72,
+   "gor": "mantar",
+   "x": 2.6,
+   "r": 1.2,
+   "periyot": 2.8,
+   "faz": 1.4
+  },
+  {
+   "m": 116,
+   "gor": "mantar",
+   "x": -1.4,
+   "r": 1.6,
+   "periyot": 3
+  },
+  {
+   "m": 124,
+   "gor": "mantar",
+   "x": 1.5,
+   "r": 1.6,
+   "periyot": 3,
+   "faz": 1.5
+  },
+  {
+   "m": 158,
+   "gor": "mantar",
+   "x": 0,
+   "r": 1.5,
+   "periyot": 2.6
+  }
+ ],
+ "dalgalar": [
+  {
+   "m": 54,
+   "dusman": "goblin",
+   "n": 5,
+   "dizi": "tek"
+  },
+  {
+   "m": 92,
+   "dusman": "goblin",
+   "n": 6,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 136,
+   "dusman": "orumcek",
+   "n": 3
+  },
+  {
+   "m": 174,
+   "dusman": "goblin",
+   "n": 8,
+   "dizi": "v"
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 84,
+  "sandik": null
+ },
+ "muzik": "orman",
+ "ortam": "orman",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "goblin",
+  "orumcek"
+ ]
+}

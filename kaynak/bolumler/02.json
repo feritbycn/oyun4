@@ -1,0 +1,107 @@
+{
+ "bolum": 2,
+ "dunya": "donmus",
+ "ad": "Esir Kampı",
+ "gorev": "kafes",
+ "giris": "Kafesler askerlerimizle dolu. Kilitleri kır.",
+ "bitis": "Kamp boşaldı, esirler özgür.",
+ "harita": {
+  "model": "kamp",
+  "tohum": 79
+ },
+ "uzunluk": 126,
+ "hiz": 3.6,
+ "zorluk": 1.16,
+ "hasarK": 0.8,
+ "baslangic": {
+  "okcu": 4
+ },
+ "askerNoktalari": [
+  {
+   "m": 24,
+   "tip": "kafes",
+   "x": 2,
+   "can": 8,
+   "kazanc": 4,
+   "asker": "kilic"
+  },
+  {
+   "m": 47,
+   "tip": "kafes",
+   "x": -2.2,
+   "can": 9,
+   "kazanc": 4,
+   "asker": "okcu"
+  },
+  {
+   "m": 53,
+   "tip": "kafes",
+   "x": 2.2,
+   "can": 9,
+   "kazanc": 3,
+   "asker": "kilic"
+  },
+  {
+   "m": 80,
+   "tip": "kafes",
+   "x": 0,
+   "can": 13,
+   "kazanc": 6,
+   "asker": "okcu"
+  },
+  {
+   "m": 106,
+   "tip": "kafes",
+   "x": -1.4,
+   "can": 11,
+   "kazanc": 4,
+   "asker": "kilic"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 34,
+   "dusman": "asker",
+   "n": 2,
+   "x": -1.6
+  },
+  {
+   "m": 66,
+   "dusman": "asker",
+   "n": 3,
+   "dizi": "v"
+  },
+  {
+   "m": 92,
+   "dusman": "asker",
+   "n": 3,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 118,
+   "dusman": "asker",
+   "n": 3,
+   "x": 1
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 44,
+  "sandik": null
+ },
+ "muzik": "donmus",
+ "ortam": "donmus",
+ "reklam": {
+  "gecis": false,
+  "odullu": false
+ },
+ "dusmanlar": [
+  "asker"
+ ]
+}

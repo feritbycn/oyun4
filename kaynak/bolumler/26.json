@@ -1,0 +1,148 @@
+{
+ "bolum": 26,
+ "dunya": "col",
+ "ad": "Mumyaların Uyanışı",
+ "gorev": "dirilis",
+ "giris": "Yere düşen mumya bir kez daha kalkar.",
+ "bitis": "Sargılar kül oldu.",
+ "harita": {
+  "model": "mezar",
+  "tohum": 967
+ },
+ "uzunluk": 226,
+ "hiz": 3.6,
+ "zorluk": 13.39,
+ "hasarK": 1.4,
+ "baslangic": {
+  "okcu": 22,
+  "kilic": 9,
+  "kalkan": 5,
+  "buyucu": 3
+ },
+ "askerNoktalari": [
+  {
+   "m": 40,
+   "tip": "fici",
+   "x": 1.9,
+   "can": 15,
+   "kazanc": 8,
+   "asker": "okcu"
+  },
+  {
+   "m": 70,
+   "tip": "kafes",
+   "x": -2,
+   "can": 16,
+   "kazanc": 7,
+   "asker": "kilic"
+  },
+  {
+   "m": 110,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 13
+    },
+    {
+     "arti": 6,
+     "asker": "buyucu"
+    }
+   ]
+  },
+  {
+   "m": 150,
+   "tip": "fici",
+   "x": 0,
+   "can": 17,
+   "kazanc": 8,
+   "asker": "okcu"
+  },
+  {
+   "m": 182,
+   "tip": "fici",
+   "x": -2,
+   "can": 17,
+   "kazanc": 5,
+   "asker": "sifaci"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 26,
+   "dusman": "mumya",
+   "n": 4,
+   "dizi": "tek"
+  },
+  {
+   "m": 54,
+   "dusman": "mumya",
+   "n": 5,
+   "dizi": "v"
+  },
+  {
+   "m": 84,
+   "dusman": "mumya",
+   "n": 6,
+   "dizi": "sira"
+  },
+  {
+   "m": 126,
+   "dusman": "mumya",
+   "n": 6,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 136,
+   "dusman": "iskelet",
+   "n": 6,
+   "dizi": "yan",
+   "gen": 4
+  },
+  {
+   "m": 166,
+   "dusman": "mumya",
+   "n": 8,
+   "dizi": "sira"
+  },
+  {
+   "m": 206,
+   "dusman": "mumya",
+   "n": 8,
+   "dizi": "v"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 165,
+   "tip": "varil",
+   "x": 1.2,
+   "can": 3
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 98,
+   "x": 0,
+   "guc": "ofke"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 140,
+  "sandik": null
+ },
+ "muzik": "col",
+ "ortam": "col",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "mumya",
+  "iskelet"
+ ]
+}

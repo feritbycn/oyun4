@@ -1,0 +1,147 @@
+{
+ "bolum": 29,
+ "dunya": "col",
+ "ad": "Firavunun Muhafızları",
+ "gorev": "elit",
+ "giris": "Seçkin muhafızlar ve iki kum büyücüsü bekliyor.",
+ "bitis": "Firavunun kapısı aralandı.",
+ "harita": {
+  "model": "piramit",
+  "tohum": 1078
+ },
+ "uzunluk": 226,
+ "hiz": 3.6,
+ "zorluk": 14.18,
+ "hasarK": 1.46,
+ "baslangic": {
+  "okcu": 26,
+  "kilic": 10,
+  "kalkan": 6,
+  "buyucu": 4,
+  "sifaci": 3
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 1.9,
+   "can": 16,
+   "kazanc": 9,
+   "asker": "okcu"
+  },
+  {
+   "m": 54,
+   "tip": "fici",
+   "x": -2,
+   "can": 16,
+   "kazanc": 6,
+   "asker": "bombaci"
+  },
+  {
+   "m": 104,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 14
+    },
+    {
+     "arti": 7,
+     "asker": "kilic"
+    }
+   ]
+  },
+  {
+   "m": 134,
+   "tip": "fici",
+   "x": 0,
+   "can": 17,
+   "kazanc": 8,
+   "asker": "okcu"
+  },
+  {
+   "m": 182,
+   "tip": "fici",
+   "x": 2,
+   "can": 17,
+   "kazanc": 8,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 38,
+   "dusman": "muhafiz",
+   "n": 2
+  },
+  {
+   "m": 70,
+   "dusman": "iskelet",
+   "n": 8,
+   "dizi": "sacik"
+  },
+  {
+   "m": 86,
+   "dusman": "muhafiz",
+   "n": 3,
+   "dizi": "v"
+  },
+  {
+   "m": 120,
+   "dusman": "atli",
+   "n": 3,
+   "dizi": "tek"
+  },
+  {
+   "m": 160,
+   "dusman": "muhafiz",
+   "n": 3
+  },
+  {
+   "m": 166,
+   "dusman": "cadi",
+   "n": 1,
+   "x": -2
+  },
+  {
+   "m": 204,
+   "dusman": "muhafiz",
+   "n": 4,
+   "dizi": "sira"
+  },
+  {
+   "m": 208,
+   "dusman": "cadi",
+   "n": 1,
+   "x": 2
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 146,
+   "x": 2,
+   "guc": "ofke"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 152,
+  "sandik": null
+ },
+ "muzik": "col",
+ "ortam": "col",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "muhafiz",
+  "iskelet",
+  "atli",
+  "cadi"
+ ]
+}

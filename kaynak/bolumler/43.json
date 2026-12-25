@@ -1,0 +1,158 @@
+{
+ "bolum": 43,
+ "dunya": "karanlik",
+ "ad": "Ölüm Büyücüleri",
+ "gorev": "dirilis",
+ "giris": "Büyücü ayaktaysa ölüler geri döner.",
+ "bitis": "Ölüler artık kalkmıyor.",
+ "harita": {
+  "model": "tapinak",
+  "tohum": 1596
+ },
+ "uzunluk": 236,
+ "hiz": 3.6,
+ "zorluk": 9.24,
+ "hasarK": 1.74,
+ "baslangic": {
+  "okcu": 36,
+  "kilic": 12,
+  "kalkan": 9,
+  "bombaci": 5
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 0,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 60,
+   "tip": "fici",
+   "x": -2,
+   "can": 17,
+   "kazanc": 8,
+   "asker": "sifaci"
+  },
+  {
+   "m": 100,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 18
+    },
+    {
+     "arti": 8,
+     "asker": "buyucu"
+    }
+   ]
+  },
+  {
+   "m": 146,
+   "tip": "fici",
+   "x": 2,
+   "can": 18,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 186,
+   "tip": "fici",
+   "x": 0,
+   "can": 18,
+   "kazanc": 9,
+   "asker": "kilic"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 38,
+   "dusman": "iskelet",
+   "n": 8,
+   "dizi": "sira"
+  },
+  {
+   "m": 43,
+   "dusman": "olum",
+   "n": 1
+  },
+  {
+   "m": 76,
+   "dusman": "golge",
+   "n": 8,
+   "dizi": "v"
+  },
+  {
+   "m": 82,
+   "dusman": "olum",
+   "n": 1,
+   "x": 2
+  },
+  {
+   "m": 116,
+   "dusman": "demir",
+   "n": 2
+  },
+  {
+   "m": 121,
+   "dusman": "olum",
+   "n": 1,
+   "x": -2
+  },
+  {
+   "m": 162,
+   "dusman": "hayalet",
+   "n": 8,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 168,
+   "dusman": "olum",
+   "n": 2
+  },
+  {
+   "m": 208,
+   "dusman": "golge",
+   "n": 9,
+   "dizi": "sira",
+   "en": 5
+  },
+  {
+   "m": 214,
+   "dusman": "olum",
+   "n": 2
+  }
+ ],
+ "yapilar": [],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 134,
+   "x": 2,
+   "guc": "enerji"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 208,
+  "sandik": null
+ },
+ "muzik": "karanlik",
+ "ortam": "karanlik",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "iskelet",
+  "olum",
+  "golge",
+  "demir",
+  "hayalet"
+ ]
+}

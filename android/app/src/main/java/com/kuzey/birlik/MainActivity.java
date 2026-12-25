@@ -13,6 +13,7 @@ public class MainActivity extends Activity {
   setContentView(game);
   game.loadUrl("file:///android_asset/index.html");
  }
+ @Override public void onBackPressed(){game.evaluateJavascript("typeof geri==='function'&&geri()",v->{if(!"true".equals(v))finish();});}
  @Override protected void onPause(){game.evaluateJavascript("if(typeof state!=='undefined'&&state==='play')pause()",null);game.onPause();super.onPause();}
  @Override protected void onResume(){super.onResume();game.onResume();}
 }

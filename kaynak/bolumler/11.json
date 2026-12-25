@@ -1,0 +1,139 @@
+{
+ "bolum": 11,
+ "dunya": "orman",
+ "ad": "Ormana Giriş",
+ "gorev": "pusu",
+ "giris": "Ağaçların arkasında bir şeyler kıpırdıyor.",
+ "bitis": "Orman kapısı açıldı.",
+ "harita": {
+  "model": "orman",
+  "tohum": 412
+ },
+ "uzunluk": 184,
+ "hiz": 3.6,
+ "zorluk": 1.77,
+ "hasarK": 1.1,
+ "baslangic": {
+  "okcu": 12,
+  "kilic": 5,
+  "kalkan": 2
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 2,
+   "can": 12,
+   "kazanc": 5,
+   "asker": "sifaci"
+  },
+  {
+   "m": 48,
+   "tip": "fici",
+   "x": -1.8,
+   "can": 13,
+   "kazanc": 6,
+   "asker": "okcu"
+  },
+  {
+   "m": 88,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 10
+    },
+    {
+     "arti": 6,
+     "asker": "kilic"
+    }
+   ]
+  },
+  {
+   "m": 118,
+   "tip": "fici",
+   "x": 0,
+   "can": 14,
+   "kazanc": 5,
+   "asker": "buyucu"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 34,
+   "dusman": "goblin",
+   "n": 4,
+   "dizi": "yan",
+   "gen": 6
+  },
+  {
+   "m": 62,
+   "dusman": "goblin",
+   "n": 5,
+   "dizi": "sacik"
+  },
+  {
+   "m": 76,
+   "dusman": "goblin",
+   "n": 4,
+   "dizi": "yan"
+  },
+  {
+   "m": 102,
+   "dusman": "goblin",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 130,
+   "dusman": "goblin",
+   "n": 6,
+   "dizi": "yan",
+   "gen": 6
+  },
+  {
+   "m": 154,
+   "dusman": "kalkanli",
+   "n": 4
+  },
+  {
+   "m": 172,
+   "dusman": "goblin",
+   "n": 7,
+   "dizi": "zikzak"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 101,
+   "tip": "varil",
+   "x": 1,
+   "can": 3
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 142,
+   "x": 2,
+   "guc": "ofke"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 80,
+  "sandik": null
+ },
+ "muzik": "orman",
+ "ortam": "orman",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "goblin",
+  "kalkanli"
+ ]
+}

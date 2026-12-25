@@ -1,0 +1,155 @@
+{
+ "bolum": 41,
+ "dunya": "karanlik",
+ "ad": "Karanlık Sınır",
+ "gorev": "hat",
+ "giris": "Gölgeler bile imparatora hizmet ediyor.",
+ "bitis": "Sınır aşıldı.",
+ "harita": {
+  "model": "sur",
+  "tohum": 1522
+ },
+ "uzunluk": 236,
+ "hiz": 3.6,
+ "zorluk": 21.81,
+ "hasarK": 1.7,
+ "baslangic": {
+  "okcu": 34,
+  "kilic": 12,
+  "kalkan": 8,
+  "buyucu": 5,
+  "sifaci": 4
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": -2,
+   "can": 16,
+   "kazanc": 9,
+   "asker": "okcu"
+  },
+  {
+   "m": 50,
+   "tip": "fici",
+   "x": 2,
+   "can": 16,
+   "kazanc": 9,
+   "asker": "kilic"
+  },
+  {
+   "m": 96,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 17
+    },
+    {
+     "arti": 7,
+     "asker": "suvari"
+    }
+   ]
+  },
+  {
+   "m": 136,
+   "tip": "fici",
+   "x": 0,
+   "can": 17,
+   "kazanc": 10,
+   "asker": "okcu"
+  },
+  {
+   "m": 180,
+   "tip": "fici",
+   "x": -2,
+   "can": 18,
+   "kazanc": 7,
+   "asker": "bombaci"
+  }
+ ],
+ "tehlikeler": [],
+ "dalgalar": [
+  {
+   "m": 36,
+   "dusman": "golge",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 66,
+   "dusman": "golge",
+   "n": 7,
+   "dizi": "yan"
+  },
+  {
+   "m": 80,
+   "dusman": "kalkanli",
+   "n": 7,
+   "dizi": "sira"
+  },
+  {
+   "m": 112,
+   "dusman": "golge",
+   "n": 8,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 152,
+   "dusman": "golge",
+   "n": 9,
+   "dizi": "sacik"
+  },
+  {
+   "m": 167,
+   "dusman": "demir",
+   "n": 2
+  },
+  {
+   "m": 196,
+   "dusman": "golge",
+   "n": 9,
+   "dizi": "sira",
+   "en": 5
+  },
+  {
+   "m": 218,
+   "dusman": "golge",
+   "n": 9,
+   "dizi": "v"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 166,
+   "tip": "varil",
+   "x": 1,
+   "can": 3
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 124,
+   "x": 0,
+   "guc": "enerji"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 200,
+  "sandik": null
+ },
+ "muzik": "karanlik",
+ "ortam": "karanlik",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "golge",
+  "kalkanli",
+  "demir"
+ ]
+}

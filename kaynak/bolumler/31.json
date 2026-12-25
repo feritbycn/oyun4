@@ -1,0 +1,159 @@
+{
+ "bolum": 31,
+ "dunya": "ates",
+ "ad": "Yanan Topraklar",
+ "gorev": "hat",
+ "giris": "Alevler yürüyor. Dağ öfkeli.",
+ "bitis": "Alevler söndü.",
+ "harita": {
+  "model": "lav",
+  "tohum": 1152
+ },
+ "uzunluk": 228,
+ "hiz": 3.6,
+ "zorluk": 19.6,
+ "hasarK": 1.5,
+ "baslangic": {
+  "okcu": 26,
+  "kilic": 9,
+  "kalkan": 6,
+  "buyucu": 4
+ },
+ "askerNoktalari": [
+  {
+   "m": 20,
+   "tip": "fici",
+   "x": 0,
+   "can": 15,
+   "kazanc": 8,
+   "asker": "okcu"
+  },
+  {
+   "m": 50,
+   "tip": "fici",
+   "x": -2,
+   "can": 16,
+   "kazanc": 8,
+   "asker": "okcu"
+  },
+  {
+   "m": 90,
+   "tip": "fici",
+   "x": 2,
+   "can": 16,
+   "kazanc": 6,
+   "asker": "sifaci"
+  },
+  {
+   "m": 120,
+   "tip": "kapilar",
+   "secenek": [
+    {
+     "arti": 15
+    },
+    {
+     "arti": 7,
+     "asker": "buyucu"
+    }
+   ]
+  },
+  {
+   "m": 162,
+   "tip": "fici",
+   "x": 1.8,
+   "can": 17,
+   "kazanc": 9,
+   "asker": "okcu"
+  }
+ ],
+ "tehlikeler": [
+  {
+   "m": 78,
+   "gor": "atesduvar",
+   "x": -1.7,
+   "r": 1.7,
+   "derin": 0.7,
+   "periyot": 3,
+   "oran": 0.07
+  }
+ ],
+ "dalgalar": [
+  {
+   "m": 36,
+   "dusman": "ates",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 66,
+   "dusman": "ates",
+   "n": 7,
+   "dizi": "zikzak"
+  },
+  {
+   "m": 104,
+   "dusman": "ates",
+   "n": 8,
+   "dizi": "yan",
+   "gen": 6
+  },
+  {
+   "m": 136,
+   "dusman": "ates",
+   "n": 8,
+   "dizi": "sira",
+   "en": 5
+  },
+  {
+   "m": 178,
+   "dusman": "ates",
+   "n": 9,
+   "dizi": "sacik"
+  },
+  {
+   "m": 196,
+   "dusman": "kalkanli",
+   "n": 6,
+   "dizi": "v"
+  },
+  {
+   "m": 212,
+   "dusman": "ates",
+   "n": 9,
+   "dizi": "zikzak"
+  }
+ ],
+ "yapilar": [
+  {
+   "m": 135,
+   "tip": "varil",
+   "x": -1.5,
+   "can": 3
+  }
+ ],
+ "duraklar": [],
+ "gucler": [
+  {
+   "m": 150,
+   "x": 0,
+   "guc": "kalkan"
+  }
+ ],
+ "boss": null,
+ "kazanma": "Yolun sonuna ulaşılır",
+ "kaybetme": "Ordu tükenir",
+ "odul": {
+  "altin": 160,
+  "sandik": null
+ },
+ "muzik": "ates",
+ "ortam": "ates",
+ "reklam": {
+  "gecis": true,
+  "odullu": true
+ },
+ "dusmanlar": [
+  "ates",
+  "kalkanli"
+ ]
+}
