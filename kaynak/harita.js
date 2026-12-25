@@ -1,13 +1,13 @@
 // Kaydırılabilir ve yakınlaştırılabilir dünya haritası. Arazi kabartması kodla çizilir.
 import { fbm } from './modeller.js'; import { BOLUMLER } from './bolumler/index.js'; import { DUNYALAR } from './dunyalar.js'; import { K, DUNYA_BITTI } from './kayit.js';
-export const GW = 760, GH = 2860; const DN = Object.keys(DUNYALAR), YM = i => GH - 270 - i * 41 - Math.floor(i / 10) * 92 - (i % 10 === 9 ? 46 : 0);
+export const GW = 760, GH = 3400; const DN = Object.keys(DUNYALAR), YM = i => GH - 270 - i * 52 - Math.floor(i / 10) * 92 - (i % 10 === 9 ? 46 : 0);
 export const nokta = i => { const d = Math.floor(i / 10), j = i % 10; return [GW / 2 + Math.sin(i * .72 + d * 1.3) * 170 + Math.sin(i * 1.9) * 28, YM(i) + (j === 9 ? -6 : 0)]; };
 let arazi = null;
 function araziCiz() {
   const s = 2, w = GW / s, h = GH / s, c = document.createElement('canvas'); c.width = w; c.height = h; const im = new ImageData(w, h), Y = new Float32Array(w * h), R = [[[198, 214, 226], [240, 246, 250], [92, 112, 132]], [[62, 92, 44], [98, 128, 58], [44, 58, 36]], [[212, 172, 108], [236, 204, 146], [160, 116, 68]], [[66, 48, 46], [98, 66, 56], [38, 28, 30]], [[62, 52, 84], [90, 76, 116], [32, 26, 46]]];
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const u = x * s / 100, v = y * s / 100, a = fbm(u + 11, v + 7, 5), m = Math.pow(Math.max(0, 1 - Math.abs(fbm(u * 1.5 + 50, v * 1.5 + 9, 4) * 2 - 1) * 1.5), 2), ke = Math.abs(x / w - .5) * 2; Y[y * w + x] = a * .75 + m * .4 - Math.pow(ke, 4) * .75 - Math.max(0, 1 - y / 40) * .4 - Math.max(0, 1 - (h - y) / 40) * .4; }
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-    const i = y * w + x, H = Y[i], dx = (Y[i + (x < w - 1 ? 1 : 0)] - Y[i - (x > 0 ? 1 : 0)]) * 9, dy = (Y[Math.min(h - 1, y + 1) * w + x] - Y[Math.max(0, y - 1) * w + x]) * 9, isik = Math.max(.35, Math.min(1.5, 1 - dx * .75 - dy * .75)), dw = (GH - 215 - y * s) / 502 + (fbm(x * .03, y * .03 + 40, 3) - .5) * .5, d = Math.max(0, Math.min(4, Math.floor(dw)));
+    const i = y * w + x, H = Y[i], dx = (Y[i + (x < w - 1 ? 1 : 0)] - Y[i - (x > 0 ? 1 : 0)]) * 9, dy = (Y[Math.min(h - 1, y + 1) * w + x] - Y[Math.max(0, y - 1) * w + x]) * 9, isik = Math.max(.35, Math.min(1.5, 1 - dx * .75 - dy * .75)), dw = (GH - 215 - y * s) / 612 + (fbm(x * .03, y * .03 + 40, 3) - .5) * .5, d = Math.max(0, Math.min(4, Math.floor(dw)));
     let q; if (H < .24) { const de = Math.max(0, H / .24), k = d === 3 ? [150, 46, 16] : d === 4 ? [40, 26, 66] : [36, 82, 112]; q = k.map(z => z * (.45 + de * .75) * (.9 + isik * .1)); if (H > .215) q = q.map((z, n) => z + 40); } else { const r = R[d], t = Math.max(0, Math.min(1, (H - .3) * 2.6)), z = H > .74 ? 2 : 0; q = [0, 1, 2].map(n => { let c0 = r[0][n] * (1 - t) + r[1][n] * t; if (z) c0 = c0 * .4 + (d === 0 ? 250 : r[2][n]) * .6; return c0 * isik; }); if (d === 3 && Math.abs(fbm(x * .05 + 8, y * .05, 3) - .5) < .012) q = [255, 110, 30]; }
     im.data.set([q[0], q[1], q[2], 255], i * 4); }
   c.getContext('2d').putImageData(im, 0, 0); return c;
@@ -25,7 +25,7 @@ export function haritaKur(el, sec, portre) {
   BOLUMLER.forEach((b, i) => { const [px, py] = nokta(i), n = i + 1, kilit = n > K.acilan, y = K.yildiz[n] || 0, e = document.createElement('button'); e.className = 'dugum' + (b.boss ? ' boss' : '') + (kilit ? ' kilit' : '') + (n === K.acilan ? ' aktif' : ''); e.style.left = px + 'px'; e.style.top = py + 'px'; e.setAttribute('aria-label', `Bölüm ${n}: ${b.ad}${kilit ? ' (kilitli)' : ''}`);
     e.innerHTML = (b.boss ? '<img alt="">' : '') + (kilit ? '<svg class="kl" viewBox="0 0 24 24"><path d="M6 10V8a6 6 0 0 1 12 0v2h1v11H5V10zm3 0h6V8a3 3 0 0 0-6 0z"/></svg>' : b.boss ? `<span>${n}</span>` : `<b>${n}</b>`) + (y ? `<u>${'★'.repeat(y)}<s>${'★'.repeat(3 - y)}</s></u>` : '');
     if (b.boss) portre(b.boss.id).then(s => e.querySelector('img').src = s); e.onclick = () => { if (!surdu) sec(n, kilit); }; ic.append(e); });
-  for (let i = 0; i < 5; i++) { const e = ekle('', 0, 300 + i * 560, 'bulut'); e.style.animationDelay = -i * 17 + 's'; }
+  for (let i = 0; i < 5; i++) { const e = ekle('', 0, 300 + i * 660, 'bulut'); e.style.animationDelay = -i * 17 + 's'; }
   W = el.clientWidth; H = el.clientHeight; if (gor.z === 1) gor.z = Math.max(.62, Math.min(1.1, W / 620));
 }
 const p = new Map(); let surdu = false, bas = null;

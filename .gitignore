@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 test.html
 package-lock.json
 .gradle/
